@@ -417,6 +417,45 @@ nav :focus-visible,.hero :focus-visible,.banda :focus-visible,.registro :focus-v
 .sesion .link{color:#fff}
 .sesion textarea{border:0;border-bottom:1px solid var(--ink);background:transparent;padding:10px 0;font:300 17px var(--sans);color:var(--ink);resize:vertical;border-radius:0}
 .sesion textarea:focus{outline:none;border-bottom:2px solid var(--blue)}
+
+/* ── NORTHPOINT Robotics (1-dic-2026): diapositiva del carrusel y proyecto destacado encima de la rejilla.
+   Ahorro pasa a la rejilla como «Próximamente» (.pill + .link). Fotos del sitio de Kioskito, ilustrativas. ── */
+.hs.hs-robot .box{max-width:540px}
+/* la foto trae focos encendidos arriba: un velo corto para que el menú se lea encima */
+.hs-robot:before{content:"";position:absolute;left:0;right:0;top:0;height:26%;z-index:1;background:linear-gradient(180deg,rgba(5,28,44,.88) 0%,rgba(5,28,44,.55) 45%,rgba(5,28,44,0) 100%);pointer-events:none}
+@media(min-width:901px){.hs.hs-robot:after{background:linear-gradient(90deg,rgba(5,28,44,.96) 0%,rgba(5,28,44,.84) 36%,rgba(5,28,44,.12) 60%,rgba(5,28,44,.5) 100%)}}
+@media(max-width:900px){.hs.hs-robot:after{background:linear-gradient(0deg,rgba(5,28,44,.97) 0%,rgba(5,28,44,.9) 46%,rgba(5,28,44,.3) 74%,rgba(5,28,44,.2) 100%)}}
+.rubro .pill+.link{margin-top:14px}
+.robo{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,40%);background:var(--navy);color:rgba(255,255,255,.84);margin-bottom:24px;scroll-margin-top:96px}
+.robo-t{padding:56px 56px 52px}
+.robo .tipo{display:flex;align-items:center;gap:14px;font:500 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-bottom:14px}
+.robo .tipo i{font-style:normal;font-size:11px;letter-spacing:.08em;border:1px solid rgba(255,255,255,.55);padding:3px 9px}
+.robo h3{color:#fff;font-size:clamp(30px,3.4vw,44px);line-height:1.15;margin-bottom:18px}
+.robo .lead{color:#fff;opacity:.9;max-width:580px}
+.robo ol{list-style:none;margin:32px 0 36px;border-top:1px solid rgba(255,255,255,.35)}
+.robo li{display:grid;grid-template-columns:44px 104px 1fr;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:15px;line-height:1.55}
+.robo li .n{font:300 26px/1 var(--serif);color:var(--cyan)}
+.robo li b{font-weight:500;color:#fff}
+.robo .ctas{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
+.robo .tel{font-size:15px;color:#fff}
+.robo figure{position:relative;margin:0;overflow:hidden;background:#F3ECE1}
+.robo figure picture{display:block;height:100%}
+.robo figure img{width:100%;height:100%;object-fit:cover;object-position:center 42%;transition:scale .9s cubic-bezier(.2,.7,.2,1)}
+.robo:hover figure img{scale:1.04}
+.robo figcaption{position:absolute;right:14px;bottom:10px;font-size:12px;color:#5A5348}
+.robo :focus-visible{outline-color:#fff}
+@media(max-width:900px){
+  .robo{grid-template-columns:1fr}
+  .robo figure{order:-1;aspect-ratio:16/11}
+  .robo figure img{object-position:center 24%}
+  .robo-t{padding:36px 28px 40px}
+}
+@media(max-width:560px){
+  .robo-t{padding:32px 20px 36px}
+  .robo li{grid-template-columns:36px 1fr;gap:4px 12px}
+  .robo li span:last-child{grid-column:2}
+}
+@media(prefers-reduced-motion:reduce){.robo figure img{transition:none}.robo:hover figure img{scale:none}}
 </style>
 <link rel="stylesheet" href="anim.css?v=20261003a">
 <style>
@@ -430,7 +469,7 @@ nav :focus-visible,.hero :focus-visible,.banda :focus-visible,.registro :focus-v
 .hs-index button.on i{background:rgba(255,255,255,.35)!important}
 .hs-index button:hover i,.hs-index button:focus-visible i{background:rgba(255,255,255,.75)!important}
 .hs-index button:focus-visible{outline:2px solid #fff;outline-offset:2px}
-.hs-pause{position:absolute;z-index:5;bottom:24px;left:calc(50% + 96px);width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(5,28,44,.35);color:#fff;cursor:pointer;display:grid;place-items:center;padding:0;transition:background .2s,color .2s}
+.hs-pause{position:absolute;z-index:5;bottom:24px;left:calc(50% + 132px);   /* 132 = media fila de 8 puntos (120) + 12 de aire; con 96 tapaba el último punto */width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(5,28,44,.35);color:#fff;cursor:pointer;display:grid;place-items:center;padding:0;transition:background .2s,color .2s}
 .hs-pause:hover{background:#fff;color:var(--navy)}
 .hs-pause svg{width:12px;height:12px;display:block;fill:currentColor}
 .hs-pause .play{display:none}
@@ -447,9 +486,9 @@ nav :focus-visible,.hero :focus-visible,.banda :focus-visible,.registro :focus-v
 <nav><div class="wrap">
   <a class="mark" href="#">NORTHPOINT</a>
   <div class="links">
-    <!-- nav del grupo (22-oct-2026): los proyectos con página propia + agendar; el botón lleva a la lista de espera del ahorro -->
-    <a href="ahorro.html">App de ahorro</a><a href="trading/">Journal</a><a href="tecnologia/">Tecnología</a><a href="family-office.html">Family Office</a><a href="fundacion.html">Fundación</a><a href="https://studioamr.github.io/anthropos/ascension.html" target="_blank" rel="noopener">Northpoint Cities</a><a href="https://studioamr.github.io/hakki/" target="_blank" rel="noopener">Ronin</a><a href="#sesion">Agendar sesión</a>
-    <a class="btn" href="ahorro.html#registro">Lista de espera</a>
+    <!-- nav del grupo (1-dic-2026): Robotics entra en lugar de la app de ahorro, que pasa a «Los proyectos» como Próximamente; el botón agenda una sesión (antes llevaba a la lista de espera del ahorro) -->
+    <a href="#robotics">Robotics</a><a href="trading/">Journal</a><a href="tecnologia/">Tecnología</a><a href="family-office.html">Family Office</a><a href="fundacion.html">Fundación</a><a href="https://studioamr.github.io/anthropos/ascension.html" target="_blank" rel="noopener">Northpoint Cities</a><a href="https://studioamr.github.io/hakki/" target="_blank" rel="noopener">Ronin</a>
+    <a class="btn" href="#sesion">Agendar sesión</a>
   </div>
 </div></nav>
 
@@ -459,17 +498,16 @@ nav :focus-visible,.hero :focus-visible,.banda :focus-visible,.registro :focus-v
       <div class="eyebrow">Bienvenido a</div>
       <h1 class="serif">NORTHPOINT</h1>
       <p class="lead">Grupo mexicano que desarrolla y opera proyectos de inversión, patrimonio, tecnología, educación y ciudades, con una fundación dedicada al mar. Gestión profesional, reglas escritas y un propósito común: que el progreso llegue a más personas y que lo construido perdure.</p>
-      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="ahorro.html#registro">Unirme a la lista de espera</a><a class="btn line inv" href="#sesion">Agendar una sesión</a><a class="btn dc" href="https://discord.gg/qFcNvGDy7n" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.5 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2a13 13 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.6-13.7zM8 15.4c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.6 8 10.6s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Discord</a></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#sesion">Agendar una sesión</a><a class="btn dc" href="https://discord.gg/qFcNvGDy7n" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.5 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2a13 13 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.6-13.7zM8 15.4c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.6 8 10.6s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>Discord</a></div>
     </div></div></div>
-    <div class="hs hs-cien" data-i="1" data-href="ahorro.html"><div class="hs-bg cien-bg"></div>
-      <div class="devs" aria-hidden="true">
-        <div class="mac"><div class="mac-scr"><picture><source type="image/webp" srcset="img/app-desk-1000.webp 1000w, img/app-desk.webp 1800w" sizes="(max-width:475px) 66vw, (max-width:900px) 314px, (max-width:1684px) 31.4vw, 528px"><img src="img/app-desk.jpg" width="1800" height="1125" alt="" decoding="async"></picture></div><div class="mac-base"></div></div>
-        <div class="iph"><i class="ib ib1"></i><i class="ib ib2"></i><i class="ib ib3"></i><i class="ib ib4"></i><div class="iph-bz"><div class="iph-in"><picture><source type="image/webp" srcset="img/app-cel-400.webp 400w, img/app-cel.webp 640w" sizes="(max-width:700px) 19vw, 127px"><img src="img/app-cel.jpg" width="640" height="1385" alt="" decoding="async"></picture><span class="iph-isl"></span></div></div></div>
-      </div><div class="wrap"><div class="box">
-      <div class="hs-k"><span>Ahorro NORTHPOINT</span><span class="hs-pill">Desde $100 USD</span></div>
-      <h2 class="serif">Empiece a ahorrar con $100 dólares.</h2>
-      <p class="lead">Sin mensualidades ni plazos forzosos. Abra su cuenta, elija su plan y vea en la app cómo trabaja su ahorro cada mes. Deposite más cuando quiera y retire cuando lo necesite.</p>
-      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="ahorro.html#registro">Unirme a la lista de espera</a><a class="btn line inv" href="ahorro.html">Conocer el ahorro</a></div>
+    <!-- NORTHPOINT ROBOTICS (1-dic-2026): toma el lugar de la diapositiva de Ahorro, que pasa a «Los proyectos» como Próximamente.
+         Foto: la del sitio de Kioskito (studioamr/sinfila), ilustrativa. Sin cifras de resultados: la prueba de 7 días es la que da los números. -->
+    <div class="hs hs-robot" data-i="1" data-href="#robotics"><div class="hs-bg" data-bg="img/robotics/kioskito" style="background-position:0 45%"></div><div class="wrap"><div class="box">
+      <div class="hs-k"><span>NORTHPOINT Robotics</span><span class="hs-pill">Kioskito</span></div>
+      <h2 class="serif">El kiosco donde sus clientes ordenan solos.</h2>
+      <p class="lead">Autoservicio para restaurantes. Se renta por mes y se prueba una semana en su local, sin costo.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#robotics">Conocer Kioskito</a><a class="btn line inv" href="https://wa.me/524434405815?text=Hola%2C%20me%20interesa%20la%20semana%20de%20prueba%20de%20Kioskito%20para%20mi%20restaurante." target="_blank" rel="noopener">Pedir la semana de prueba</a></div>
+      <p style="margin-top:14px;font-size:13px;opacity:.7">Imagen ilustrativa.</p>
     </div></div></div>
     <!-- TRADING (22-oct-2026): la app de escritorio de la mesa. Mockup de Mac (anim.css .devs/.mac) con la pantalla Log trade; fondo = estratos, ya cargado en la banda. -->
     <div class="hs hs-cien hs-trade" data-i="2" data-href="trading/"><div class="hs-bg" data-bg="img/estratos" style="background-position:center 40%"></div>
@@ -519,7 +557,7 @@ nav :focus-visible,.hero :focus-visible,.banda :focus-visible,.registro :focus-v
   </div>
   <div class="hs-index" role="group" aria-label="Divisiones de NORTHPOINT">
     <button data-i="0" class="on" aria-label="NORTHPOINT"><span>NORTHPOINT</span><i><em></em></i></button>
-    <button data-i="1" aria-label="Ahorro"><span>Ahorro</span><i><em></em></i></button>
+    <button data-i="1" aria-label="Robotics"><span>Robotics</span><i><em></em></i></button>
     <button data-i="2" aria-label="Trading"><span>Trading</span><i><em></em></i></button>
     <button data-i="3" aria-label="Memos"><span>Memos</span><i><em></em></i></button>
     <button data-i="4" aria-label="Family Office"><span>Family Office</span><i><em></em></i></button>
@@ -552,16 +590,33 @@ nav :focus-visible,.hero :focus-visible,.banda :focus-visible,.registro :focus-v
 
 <section class="rubros" id="proyectos"><div class="wrap">
   <div class="sec-head">
-    <div><div class="eyebrow">Los proyectos</div><h2 class="serif" style="margin-top:12px">Seis frentes, un propósito.</h2></div>
+    <div><div class="eyebrow">Los proyectos</div><h2 class="serif" style="margin-top:12px">Siete frentes, un propósito.</h2></div>
     <p>Cada uno con sus reglas escritas y su propio equipo. Todos aportan al mismo fin.</p>
   </div>
+  <!-- NORTHPOINT ROBOTICS (1-dic-2026): proyecto destacado, encima de la rejilla. Kioskito y la prueba de 7 días, con el mismo texto de las propuestas impresas.
+       El botón va al WhatsApp de ventas (443 440 5815); la dirección del sitio de Kioskito todavía no se enlaza. Foto del sitio de Kioskito, ilustrativa. -->
+  <article class="robo" id="robotics">
+    <div class="robo-t">
+      <div class="tipo"><span>Robótica</span><i>Morelia</i></div>
+      <h3 class="serif">NORTHPOINT Robotics</h3>
+      <p class="lead">Kioskito es nuestro kiosco de autoservicio para restaurantes: una pantalla táctil, junto al mostrador, donde el cliente ve el menú y arma su pedido a su ritmo.</p>
+      <ol>
+        <li><span class="n">01</span><b>Conocer</b><span>Una reunión de 30 minutos para entender cómo ordenan y pagan hoy sus clientes.</span></li>
+        <li><span class="n">02</span><b>Probar</b><span>Un kiosco en su local durante siete días, sin costo y con las condiciones por escrito.</span></li>
+        <li><span class="n">03</span><b>Decidir</b><span>Un reporte de una página con sus números. Si no continúa, retiramos el equipo.</span></li>
+      </ol>
+      <div class="ctas"><a class="btn" href="https://wa.me/524434405815?text=Hola%2C%20me%20interesa%20la%20semana%20de%20prueba%20de%20Kioskito%20para%20mi%20restaurante." target="_blank" rel="noopener">Pedir la semana de prueba</a><span class="tel">WhatsApp 443 440 5815</span></div>
+    </div>
+    <figure><picture><source type="image/webp" srcset="img/robotics/kiosko.webp"><img src="img/robotics/kiosko.jpg" width="1000" height="1241" alt="Kiosco de autoservicio de piso con pantalla táctil y terminal de cobro" loading="lazy" decoding="async"></picture><figcaption>Imagen ilustrativa.</figcaption></figure>
+  </article>
   <div class="rubros-grid">
-    <a class="rubro" href="ahorro.html"><picture><source type="image/webp" srcset="img/app-desk-1000.webp 1000w, img/app-desk.webp 1800w" sizes="(max-width:700px) 90vw, 384px"><img src="img/app-desk.jpg" width="1800" height="1125" alt="La app de ahorro NORTHPOINT en una computadora" loading="lazy" decoding="async"></picture><div class="rubro-t"><span class="tipo">Inversión</span><h3 class="serif">Ahorro NORTHPOINT</h3><p>Su ahorro, operado por una mesa profesional, desde $100 USD. Custodia a su nombre.</p><span class="link">Conocer el ahorro</span></div></a>
     <a class="rubro" href="family-office.html#sesion"><picture><source type="image/webp" srcset="img/family-office.webp"><img src="img/family-office.jpg" width="1400" height="875" alt="Sala de juntas del Family Office" loading="lazy" decoding="async"></picture><div class="rubro-t"><span class="tipo">Patrimonio</span><h3 class="serif">Family Office</h3><p>La oficina privada que ordena lo que su familia ya construyó: inversiones, empresa, inmuebles, impuestos y sucesión.</p><span class="link">Agendar una sesión</span></div></a>
     <a class="rubro" href="trading/"><picture><source type="image/webp" srcset="img/trading/dash.webp"><img src="img/trading/dash.jpg" width="1800" height="1125" alt="Dashboard del Trading Journal" loading="lazy" decoding="async"></picture><div class="rubro-t"><span class="tipo">Tecnología</span><h3 class="serif">Trading Journal</h3><p>La app de escritorio que anota cada trade solo. Mac y Windows, 7 días gratis.</p><span class="link">Conocer la app</span></div></a>
     <a class="rubro" href="academia.html"><picture><source type="image/webp" srcset="img/academia.webp"><img src="img/academia.jpg" width="1536" height="1536" alt="Academia NORTHPOINT" loading="lazy" decoding="async"></picture><div class="rubro-t"><span class="tipo">Educación</span><h3 class="serif">Academia</h3><p>Aprenda a operar como nuestra mesa. Clases a su ritmo y programas con certificado.</p><span class="link">Ver las clases</span></div></a>
     <a class="rubro" id="cities" href="https://studioamr.github.io/anthropos/ascension.html" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="img/cities.webp"><img src="img/cities.jpg" width="1440" height="650" alt="Estudio conceptual de un distrito de Northpoint Cities" loading="lazy" decoding="async"></picture><div class="rubro-t"><span class="tipo">Ciudades</span><h3 class="serif">Northpoint Cities</h3><span class="ec">Imagen: estudio conceptual.</span><p>Anthropos, una ciudad concebida desde cero para la era de la inteligencia artificial. Sin predio elegido todavía.</p><span class="pill">En estudio</span></div></a>
     <a class="rubro" href="fundacion.html"><picture><source type="image/webp" srcset="img/fundacion-ruinas.webp"><img src="img/fundacion-ruinas.jpg" width="1800" height="1018" alt="Buzo científico documenta las ruinas de un templo sumergido cubierto de coral" loading="lazy" decoding="async"></picture><div class="rubro-t"><span class="tipo">Filantropía</span><h3 class="serif">Fundación NORTHPOINT</h3><p>Rescate del mar e investigación oceánica en las costas de México. En formación.</p><span class="link">Conocer la fundación</span></div></a>
+    <!-- AHORRO (1-dic-2026): sale del menú y del carrusel; queda aquí como «Próximamente», con la lista de espera. -->
+    <a class="rubro" href="ahorro.html#registro"><picture><source type="image/webp" srcset="img/app-desk-1000.webp 1000w, img/app-desk.webp 1800w" sizes="(max-width:700px) 90vw, 384px"><img src="img/app-desk.jpg" width="1800" height="1125" alt="La app de ahorro NORTHPOINT en una computadora" loading="lazy" decoding="async"></picture><div class="rubro-t"><span class="tipo">Inversión</span><h3 class="serif">Ahorro NORTHPOINT</h3><p>Su ahorro, operado por una mesa profesional, desde $100 USD. Custodia a su nombre.</p><span class="pill">Próximamente</span><span class="link">Unirme a la lista de espera</span></div></a>
   </div>
 </div></section>
 
@@ -635,7 +690,7 @@ nav :focus-visible,.hero :focus-visible,.banda :focus-visible,.registro :focus-v
   <form id="sesionForm">
     <label>Nombre<input name="nombre" required autocomplete="name"></label>
     <label>Correo o WhatsApp<input name="contacto" required autocomplete="email"></label>
-    <label>Me interesa<select name="interes"><option>Ahorro NORTHPOINT</option><option>Family Office</option><option>Trading Journal</option><option>Academia</option><option>Northpoint Cities</option><option>Fundación NORTHPOINT</option></select></label>
+    <label>Me interesa<select name="interes"><option>Family Office</option><option>NORTHPOINT Robotics</option><option>Trading Journal</option><option>Academia</option><option>Northpoint Cities</option><option>Fundación NORTHPOINT</option><option>Ahorro NORTHPOINT</option></select></label>
     <label>Mensaje<textarea name="mensaje" rows="3" placeholder="Opcional"></textarea></label>
     <button class="btn" type="submit">Agendar una sesión</button>
     <div class="ok" id="sesionOk">Listo. Se abrió su correo con la solicitud; envíelo y le respondemos para agendar.</div>
@@ -656,7 +711,7 @@ nav :focus-visible,.hero :focus-visible,.banda :focus-visible,.registro :focus-v
     <a class="rs" href="https://www.tiktok.com/@alpha_kaizen0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a7.9 7.9 0 0 0 4.4 1.3V6.6a4.5 4.5 0 0 1-4.4-4.6z"/></svg><span>TikTok</span></a>
     <a class="rs" href="https://kick.com/alphakaizen" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h5v6h2V6h2V3h5v5h-2v3h-2v2h2v3h2v5h-5v-3h-2v-3H8v6H3z"/></svg><span>Kick</span></a>
   </div>
-  <p class="mas-np" style="margin:22px 0 18px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18)"><b style="color:#fff;font-weight:500">Más de NORTHPOINT</b> · <a href="ahorro.html" style="color:#fff">Ahorro</a> · <a href="trading/" style="color:#fff">Trading Journal</a> · <a href="family-office.html" style="color:#fff">Family Office</a> · <a href="academia.html" style="color:#fff">Academia</a> · <a href="fundacion.html" style="color:#fff">Fundación</a> · <a href="https://studioamr.github.io/anthropos/ascension.html" style="color:#fff" target="_blank" rel="noopener">Northpoint Cities</a> · <a href="terminal.html" style="color:#fff">Terminal</a> · <a href="northpoint-app.html" style="color:#fff">La app del Terminal</a> · <a href="memos.html" style="color:#fff">Memos</a> · <a href="equipo.html" style="color:#fff">Socios</a> · <a href="newsletter.html" style="color:#fff">Newsletter</a> · <a href="kuro.html" style="color:#fff">Kuro</a></p>
+  <p class="mas-np" style="margin:22px 0 18px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18)"><b style="color:#fff;font-weight:500">Más de NORTHPOINT</b> · <a href="#robotics" style="color:#fff">Robotics</a> · <a href="trading/" style="color:#fff">Trading Journal</a> · <a href="family-office.html" style="color:#fff">Family Office</a> · <a href="academia.html" style="color:#fff">Academia</a> · <a href="fundacion.html" style="color:#fff">Fundación</a> · <a href="https://studioamr.github.io/anthropos/ascension.html" style="color:#fff" target="_blank" rel="noopener">Northpoint Cities</a> · <a href="ahorro.html" style="color:#fff">Ahorro</a> ·<a href="terminal.html" style="color:#fff">Terminal</a> · <a href="northpoint-app.html" style="color:#fff">La app del Terminal</a> · <a href="memos.html" style="color:#fff">Memos</a> · <a href="equipo.html" style="color:#fff">Socios</a> · <a href="newsletter.html" style="color:#fff">Newsletter</a> · <a href="kuro.html" style="color:#fff">Kuro</a></p>
   <p><a href="privacidad.html" style="color:#fff">Aviso de privacidad</a> · <a href="legal/terminos.html" style="color:#fff">Términos</a> · <a href="legal/riesgo.html" style="color:#fff">Aviso de riesgo</a> · <a href="ahorro.html#faq" style="color:#fff">Preguntas frecuentes</a> · <a href="equipo.html" style="color:#fff">El equipo</a></p>
 </div></footer>
 <script>
