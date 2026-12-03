@@ -105,355 +105,355 @@
   {
    "sym": "NQ",
    "nombre": "Nasdaq 100",
-   "precio": 27421.75,
-   "cambio": 1321.5,
-   "pct": 5.06
+   "precio": 27529.0,
+   "cambio": 428.5,
+   "pct": 1.58
   },
   {
    "sym": "ES",
    "nombre": "S&P 500",
-   "precio": 7420.75,
-   "cambio": 225.0,
-   "pct": 3.13
+   "precio": 7380.5,
+   "cambio": 29.5,
+   "pct": 0.4
   },
   {
    "sym": "GC",
    "nombre": "Oro",
-   "precio": 3667.2,
-   "cambio": 131.4,
-   "pct": 3.72
+   "precio": 3786.5,
+   "cambio": 120.7,
+   "pct": 3.29
   },
   {
    "sym": "CL",
    "nombre": "Crudo WTI",
-   "precio": 87.87,
-   "cambio": 4.19,
-   "pct": 5.01
+   "precio": 85.04,
+   "cambio": 2.64,
+   "pct": 3.2
   },
   {
    "sym": "RTY",
    "nombre": "Russell 2000",
-   "precio": 2771.1,
-   "cambio": 65.0,
-   "pct": 2.4
+   "precio": 2769.1,
+   "cambio": 15.7,
+   "pct": 0.57
   },
   {
    "sym": "YM",
    "nombre": "Dow 30",
-   "precio": 51240.0,
-   "cambio": 1012.0,
-   "pct": 2.01
+   "precio": 51005.0,
+   "cambio": 154.0,
+   "pct": 0.3
   },
   {
    "sym": "BTC",
    "nombre": "Bitcoin CME",
-   "precio": 60135.0,
-   "cambio": -55.0,
-   "pct": -0.09
+   "precio": 54250.0,
+   "cambio": -4115.0,
+   "pct": -7.05
   }
  ],
  "acciones": [
   {
    "tick": "VT",
    "nombre": "Vanguard Total World",
-   "precio": 152.25,
-   "pct": 2.73,
+   "precio": 152.38,
+   "pct": 3.28,
    "moneda": "USD"
   },
   {
    "tick": "VOO",
    "nombre": "Vanguard S&P 500",
-   "precio": 679.33,
-   "pct": 2.32,
+   "precio": 677.11,
+   "pct": 2.77,
    "moneda": "USD"
   },
   {
    "tick": "VTI",
    "nombre": "Vanguard Total US",
-   "precio": 364.42,
-   "pct": 2.58,
+   "precio": 363.75,
+   "pct": 2.99,
    "moneda": "USD"
   },
   {
    "tick": "VXUS",
    "nombre": "Vanguard Internacional",
-   "precio": 80.76,
-   "pct": 3.21,
+   "precio": 81.14,
+   "pct": 4.0,
    "moneda": "USD"
   },
   {
    "tick": "QQQ",
    "nombre": "Invesco Nasdaq 100",
-   "precio": 670.01,
-   "pct": 2.92,
+   "precio": 670.38,
+   "pct": 5.75,
    "moneda": "USD"
   },
   {
    "tick": "SPY",
    "nombre": "SPDR S&P 500",
-   "precio": 739.05,
-   "pct": 2.32,
+   "precio": 736.6,
+   "pct": 2.78,
    "moneda": "USD"
   },
   {
    "tick": "BND",
    "nombre": "Vanguard Bonos US",
-   "precio": 70.67,
-   "pct": -0.97,
+   "precio": 70.63,
+   "pct": -1.35,
    "moneda": "USD"
   },
   {
    "tick": "SCHD",
    "nombre": "Schwab Dividendos",
-   "precio": 35.33,
-   "pct": 2.73,
+   "precio": 35.35,
+   "pct": 0.17,
    "moneda": "USD"
   },
   {
    "tick": "VNQ",
    "nombre": "Vanguard Inmobiliario",
-   "precio": 94.98,
-   "pct": 1.4,
+   "precio": 95.17,
+   "pct": -0.51,
    "moneda": "USD"
   },
   {
    "tick": "IEMG",
    "nombre": "iShares Emergentes",
-   "precio": 73.59,
-   "pct": 4.49,
+   "precio": 73.6,
+   "pct": 7.01,
    "moneda": "USD"
   },
   {
    "tick": "GLD",
    "nombre": "SPDR Oro",
-   "precio": 330.62,
-   "pct": -0.72,
+   "precio": 343.91,
+   "pct": 5.03,
    "moneda": "USD"
   },
   {
    "tick": "IBIT",
    "nombre": "iShares Bitcoin",
-   "precio": 34.19,
-   "pct": -1.24,
+   "precio": 30.84,
+   "pct": -9.48,
    "moneda": "USD"
   },
   {
    "tick": "AAPL",
    "nombre": "Apple",
-   "precio": 351.19,
-   "pct": 0.6,
+   "precio": 344.54,
+   "pct": -3.1,
    "moneda": "USD"
   },
   {
    "tick": "MSFT",
    "nombre": "Microsoft",
-   "precio": 475.46,
-   "pct": -3.46,
+   "precio": 466.66,
+   "pct": -4.75,
    "moneda": "USD"
   },
   {
    "tick": "NVDA",
    "nombre": "Nvidia",
-   "precio": 156.67,
-   "pct": -5.08,
+   "precio": 150.37,
+   "pct": 0.72,
    "moneda": "USD"
   },
   {
    "tick": "GOOGL",
    "nombre": "Alphabet",
-   "precio": 299.98,
-   "pct": 6.34,
+   "precio": 290.88,
+   "pct": 6.51,
    "moneda": "USD"
   },
   {
    "tick": "AMZN",
    "nombre": "Amazon",
-   "precio": 262.48,
-   "pct": 2.78,
+   "precio": 258.14,
+   "pct": 5.61,
    "moneda": "USD"
   },
   {
    "tick": "META",
    "nombre": "Meta",
-   "precio": 647.97,
-   "pct": 8.43,
+   "precio": 633.58,
+   "pct": 3.88,
    "moneda": "USD"
   },
   {
    "tick": "TSLA",
    "nombre": "Tesla",
-   "precio": 424.46,
-   "pct": 10.12,
+   "precio": 425.27,
+   "pct": 11.87,
    "moneda": "USD"
   },
   {
    "tick": "BRK-B",
    "nombre": "Berkshire",
-   "precio": 573.72,
-   "pct": 0.24,
+   "precio": 569.22,
+   "pct": -1.74,
    "moneda": "USD"
   },
   {
    "tick": "COST",
    "nombre": "Costco",
-   "precio": 1077.06,
-   "pct": -1.9,
+   "precio": 1098.39,
+   "pct": 1.07,
    "moneda": "USD"
   },
   {
    "tick": "JPM",
    "nombre": "JPMorgan",
-   "precio": 324.11,
-   "pct": 2.35,
+   "precio": 320.19,
+   "pct": 1.09,
    "moneda": "USD"
   },
   {
    "tick": "V",
    "nombre": "Visa",
-   "precio": 424.97,
-   "pct": 3.8,
+   "precio": 429.47,
+   "pct": 1.2,
    "moneda": "USD"
   },
   {
    "tick": "UNH",
    "nombre": "UnitedHealth",
-   "precio": 350.6,
-   "pct": 4.32,
+   "precio": 364.96,
+   "pct": 5.42,
    "moneda": "USD"
   }
  ],
  "noticias": [
   {
-   "titulo": "Macy's posts sixth straight quarter of comparable sales growth",
-   "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+   "titulo": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+   "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
    "fuente": "CNBC",
-   "fecha": "Wed, 02 Dec 2026 12:58:50 GMT"
+   "fecha": "Thu, 03 Dec 2026 15:55:39 GMT"
   },
   {
-   "titulo": "Domino’s might need more chicken if it wants to win the pizza wars, analyst says",
-   "url": "https://www.marketwatch.com/story/to-win-the-pizza-wars-dominos-might-need-more-chicken-analyst-says-e671adc8?mod=mw_rss_topstories",
+   "titulo": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+   "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
-   "fecha": "Wed, 02 Dec 2026 12:58:00 GMT"
+   "fecha": "Thu, 03 Dec 2026 15:45:00 GMT"
   },
   {
-   "titulo": "Why Warren Buffett’s death is a pivotal moment for a stock market caught between ‘gambling’ and artificial intelligence",
-   "url": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
+   "titulo": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
+   "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
-   "fecha": "Wed, 02 Dec 2026 12:54:00 GMT"
+   "fecha": "Thu, 03 Dec 2026 15:31:00 GMT"
   },
   {
-   "titulo": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-   "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
+   "titulo": "Is it rude to ask people to give me cash — and only cash — this Christmas?",
+   "url": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Thu, 03 Dec 2026 15:25:00 GMT"
+  },
+  {
+   "titulo": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
+   "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Thu, 03 Dec 2026 15:09:00 GMT"
+  },
+  {
+   "titulo": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
+   "url": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Thu, 03 Dec 2026 15:05:00 GMT"
+  },
+  {
+   "titulo": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+   "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
    "fuente": "CNBC",
-   "fecha": "Wed, 02 Dec 2026 12:37:44 GMT"
+   "fecha": "Thu, 03 Dec 2026 15:00:11 GMT"
   },
   {
-   "titulo": "Even a government watchdog is worried about the private-equity risks to your 401(k)",
-   "url": "https://www.marketwatch.com/story/even-a-government-watchdog-is-worried-about-the-private-equity-risks-to-your-401-k-010808b1?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 02 Dec 2026 12:30:00 GMT"
-  },
-  {
-   "titulo": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
-   "url": "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 02 Dec 2026 12:21:00 GMT"
-  },
-  {
-   "titulo": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 02 Dec 2026 12:15:00 GMT"
-  },
-  {
-   "titulo": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-   "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+   "titulo": "AI and quantum computing raise encryption risks: What you need to know",
+   "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
    "fuente": "CNBC",
-   "fecha": "Wed, 02 Dec 2026 12:10:29 GMT"
+   "fecha": "Thu, 03 Dec 2026 14:45:31 GMT"
   },
   {
-   "titulo": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
-   "url": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
+   "titulo": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
    "fuente": "CNBC",
-   "fecha": "Wed, 02 Dec 2026 12:06:01 GMT"
+   "fecha": "Thu, 03 Dec 2026 14:43:28 GMT"
   },
   {
-   "titulo": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
-   "url": "https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html",
+   "titulo": "Gold jumps 2% as bitcoin slides on latest encryption panic",
+   "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
    "fuente": "CNBC",
-   "fecha": "Wed, 02 Dec 2026 12:00:01 GMT"
+   "fecha": "Thu, 03 Dec 2026 14:40:08 GMT"
   },
   {
-   "titulo": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
-   "url": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 02 Dec 2026 11:31:00 GMT"
+   "titulo": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+   "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
+   "fuente": "CNBC",
+   "fecha": "Thu, 03 Dec 2026 14:33:59 GMT"
+  },
+  {
+   "titulo": "Bitcoin plunges 13% as quantum security worries grow",
+   "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+   "fuente": "CNBC",
+   "fecha": "Thu, 03 Dec 2026 14:33:05 GMT"
   },
   {
    "titulo": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
    "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
-   "fecha": "Wed, 02 Dec 2026 11:15:00 GMT"
+   "fecha": "Thu, 03 Dec 2026 14:15:00 GMT"
   },
   {
-   "titulo": "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
-   "url": "https://www.marketwatch.com/story/sticky-inflation-an-el-nino-food-shock-and-a-yield-curve-inversion-what-could-catch-investors-by-surprise-in-2027-09f0e3a7?mod=mw_rss_topstories",
+   "titulo": "Tech companies give markets a scare about encryption. What investors need to know",
+   "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+   "fuente": "CNBC",
+   "fecha": "Thu, 03 Dec 2026 14:13:57 GMT"
+  },
+  {
+   "titulo": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+   "url": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
-   "fecha": "Wed, 02 Dec 2026 11:05:00 GMT"
+   "fecha": "Thu, 03 Dec 2026 14:07:00 GMT"
+  },
+  {
+   "titulo": "This is the most common move investors make when the stock markets swing",
+   "url": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Thu, 03 Dec 2026 14:01:00 GMT"
+  },
+  {
+   "titulo": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+   "url": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Thu, 03 Dec 2026 13:53:00 GMT"
+  },
+  {
+   "titulo": "Buffett's best advice for most individual investors",
+   "url": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
+   "fuente": "CNBC",
+   "fecha": "Thu, 03 Dec 2026 13:46:23 GMT"
   },
   {
    "titulo": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
    "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
-   "fecha": "Wed, 02 Dec 2026 10:15:00 GMT"
+   "fecha": "Thu, 03 Dec 2026 13:45:00 GMT"
   },
   {
-   "titulo": "What luxury real estate buyers want most, according to The Agency founder Mauricio Umansky",
-   "url": "https://www.marketwatch.com/story/what-luxury-real-estate-buyers-want-most-according-to-the-agency-founder-mauricio-umansky-bfbc45cf?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 02 Dec 2026 09:58:00 GMT"
-  },
-  {
-   "titulo": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-   "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+   "titulo": "Apple was one of Warren Buffett's best investments. Here's what made it special",
+   "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
    "fuente": "CNBC",
-   "fecha": "Wed, 02 Dec 2026 06:43:32 GMT"
+   "fecha": "Thu, 03 Dec 2026 13:40:08 GMT"
   },
   {
-   "titulo": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-   "url": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
+   "titulo": "What will happen to Warren Buffett’s $158 billion fortune?",
+   "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html",
    "fuente": "CNBC",
-   "fecha": "Wed, 02 Dec 2026 06:00:01 GMT"
+   "fecha": "Thu, 03 Dec 2026 12:59:57 GMT"
   },
   {
-   "titulo": "MLB begins player lockout after failing to reach new labor deal",
-   "url": "https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html",
+   "titulo": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
+   "url": "https://www.cnbc.com/2026/12/03/norway-nobel-peace-chair-trump-slammed-prize.html",
    "fuente": "CNBC",
-   "fecha": "Wed, 02 Dec 2026 05:34:20 GMT"
-  },
-  {
-   "titulo": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
-   "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
-   "fuente": "CNBC",
-   "fecha": "Wed, 02 Dec 2026 04:20:11 GMT"
-  },
-  {
-   "titulo": "House passes BAAJA permitting bill sought by energy, tech sectors",
-   "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
-   "fuente": "CNBC",
-   "fecha": "Tue, 01 Dec 2026 23:04:20 GMT"
-  },
-  {
-   "titulo": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-   "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-   "fuente": "CNBC",
-   "fecha": "Tue, 01 Dec 2026 19:57:38 GMT"
-  },
-  {
-   "titulo": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
-   "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
-   "fuente": "CNBC",
-   "fecha": "Tue, 01 Dec 2026 19:11:39 GMT"
+   "fecha": "Thu, 03 Dec 2026 12:09:32 GMT"
   }
  ],
  "videos": [
@@ -567,7 +567,7 @@
   }
  ],
  "directos": [],
- "ts": "2026-12-02T13:01:31Z",
+ "ts": "2026-12-03T15:56:01Z",
  "fallas": [
   "videos",
   "directos"
