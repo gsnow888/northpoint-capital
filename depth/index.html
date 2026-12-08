@@ -137,7 +137,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 46px;font:400 14px var(--
 <div class="bar"><b>Suscripción abierta.</b> Order flow tick a tick: cripto, índices, oro y acciones <a href="#precio">Ver planes →</a></div>
 <div class="navw"><div class="w"><nav>
   <a class="logo" href="#"><i></i>NORTHPOINT<span>DEPTH</span></a>
-  <div class="lk"><a href="#funciones">Funciones</a><a href="#herramientas">Herramientas</a><a href="#liquidez">Liquidez</a><a href="#precio">Planes</a><a href="#preguntas">Preguntas</a></div>
+  <div class="lk"><a href="#funciones">Funciones</a><a href="#herramientas">Herramientas</a><a href="#liquidez">Liquidez</a><a href="#precio">Planes</a><a href="#preguntas">Preguntas</a><a href="#fundadores">Fundadores</a></div>
   <a class="in" href="login.html">Ingresar</a>
   <a class="btn sm" href="#precio">Obtén acceso <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
 </nav></div></div>
@@ -216,6 +216,28 @@ footer{border-top:1px solid var(--line);padding:56px 0 46px;font:400 14px var(--
 </div>
   <div class="mq"><div id="mq1"></div></div><div class="mq r"><div id="mq2"></div></div><div class="mq"><div id="mq3"></div></div>
 </section>
+
+<section id="fundadores"><div class="w">
+  <span class="pill rv"><i></i>Fundadores</span>
+  <h2 class="rv">Descarga la app de escritorio</h2>
+  <p class="lead rv">Solo para fundadores. Escribe tu código de descarga</p>
+  <form id="dlF" class="rv" style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:26px auto 0;max-width:460px">
+    <input id="dlC" inputmode="numeric" autocomplete="off" placeholder="Código de descarga" style="flex:1;min-width:200px;font:500 15px var(--h);color:#fff;background:var(--card);border:1px solid var(--line);border-radius:7px;padding:14px 16px;outline:none">
+    <button class="btn" type="submit">Descargar para Mac <svg viewBox="0 0 24 24"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg></button>
+  </form>
+  <p id="dlM" style="text-align:center;color:var(--mut);font-size:13px;margin-top:14px">Versión 1.10.91 · Mac con chip Apple (M1 o más nuevo)</p>
+</div></section>
+<script>
+(function () {
+  var H = '088445eef61e4ada79493aa186c250ecf42be4eaabd0c308568ee69acc8f9f77', U = 'https://github.com/studioamr/northpoint-depth/releases/download/v1.10.91/NORTHPOINT-DEPTH-mac-arm64.dmg';
+  document.getElementById('dlF').addEventListener('submit', async function (e) {
+    e.preventDefault(); var c = document.getElementById('dlC').value.replace(/\s/g, ''), m = document.getElementById('dlM');
+    var b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('npd-dl:' + c)), h = Array.from(new Uint8Array(b)).map(function (x) { return x.toString(16).padStart(2, '0'); }).join('');
+    if (h !== H) { m.textContent = 'Código incorrecto'; m.style.color = '#ff6b7a'; return; }
+    m.style.color = ''; m.innerHTML = 'Descargando… Al abrirla la primera vez: clic derecho en la app → Abrir (no está firmada por Apple)'; location.href = U;
+  });
+})();
+</script>
 
 <section id="precio"><div class="w">
   <span class="pill rv"><i></i>Planes</span>
