@@ -215,319 +215,343 @@
   {
    "sym": "NQ",
    "nombre": "Nasdaq 100",
-   "precio": 26183.0,
-   "cambio": -139.5,
-   "pct": -0.53
+   "precio": 26634.75,
+   "cambio": 312.25,
+   "pct": 1.19
   },
   {
    "sym": "ES",
    "nombre": "S&P 500",
-   "precio": 6974.5,
-   "cambio": -94.25,
-   "pct": -1.33
+   "precio": 7052.0,
+   "cambio": -16.75,
+   "pct": -0.24
   },
   {
    "sym": "GC",
    "nombre": "Oro",
-   "precio": 3636.4,
-   "cambio": -107.3,
-   "pct": -2.87
+   "precio": 3680.9,
+   "cambio": -62.8,
+   "pct": -1.68
   },
   {
    "sym": "CL",
    "nombre": "Crudo WTI",
-   "precio": 77.87,
-   "cambio": 0.67,
-   "pct": 0.87
+   "precio": 78.8,
+   "cambio": 1.6,
+   "pct": 2.07
   },
   {
    "sym": "RTY",
    "nombre": "Russell 2000",
-   "precio": 2602.7,
-   "cambio": -43.7,
-   "pct": -1.65
+   "precio": 2629.2,
+   "cambio": -17.2,
+   "pct": -0.65
   },
   {
    "sym": "YM",
    "nombre": "Dow 30",
-   "precio": 48128.0,
-   "cambio": -904.0,
-   "pct": -1.84
+   "precio": 48380.0,
+   "cambio": -652.0,
+   "pct": -1.33
   },
   {
    "sym": "BTC",
    "nombre": "Bitcoin CME",
-   "precio": 42650.0,
-   "cambio": -3935.0,
-   "pct": -8.45
+   "precio": 44035.0,
+   "cambio": -2550.0,
+   "pct": -5.47
   }
  ],
  "acciones": [
   {
    "tick": "VT",
    "nombre": "Vanguard Total World",
-   "precio": 143.34,
-   "pct": -4.76,
+   "precio": 144.14,
+   "pct": -4.23,
    "moneda": "USD"
   },
   {
    "tick": "VOO",
    "nombre": "Vanguard S&P 500",
-   "precio": 636.16,
-   "pct": -4.49,
+   "precio": 639.83,
+   "pct": -3.94,
    "moneda": "USD"
   },
   {
    "tick": "VTI",
    "nombre": "Vanguard Total US",
-   "precio": 341.96,
-   "pct": -4.47,
+   "precio": 343.82,
+   "pct": -3.95,
    "moneda": "USD"
   },
   {
    "tick": "VXUS",
    "nombre": "Vanguard Internacional",
-   "precio": 76.53,
-   "pct": -5.16,
+   "precio": 76.91,
+   "pct": -4.68,
    "moneda": "USD"
   },
   {
    "tick": "QQQ",
    "nombre": "Invesco Nasdaq 100",
-   "precio": 632.93,
-   "pct": -3.18,
+   "precio": 638.94,
+   "pct": -2.26,
    "moneda": "USD"
   },
   {
    "tick": "SPY",
    "nombre": "SPDR S&P 500",
-   "precio": 692.1,
-   "pct": -4.51,
+   "precio": 696.15,
+   "pct": -3.95,
    "moneda": "USD"
   },
   {
    "tick": "BND",
    "nombre": "Vanguard Bonos US",
-   "precio": 71.39,
-   "pct": 0.36,
+   "precio": 71.38,
+   "pct": 0.35,
    "moneda": "USD"
   },
   {
    "tick": "SCHD",
    "nombre": "Schwab Dividendos",
-   "precio": 33.12,
-   "pct": -5.86,
+   "precio": 33.17,
+   "pct": -5.71,
    "moneda": "USD"
   },
   {
    "tick": "VNQ",
    "nombre": "Vanguard Inmobiliario",
-   "precio": 94.46,
-   "pct": -1.89,
+   "precio": 94.84,
+   "pct": -1.5,
    "moneda": "USD"
   },
   {
    "tick": "IEMG",
    "nombre": "iShares Emergentes",
-   "precio": 67.45,
-   "pct": -6.46,
+   "precio": 68.09,
+   "pct": -5.57,
    "moneda": "USD"
   },
   {
    "tick": "GLD",
    "nombre": "SPDR Oro",
-   "precio": 331.94,
-   "pct": -5.89,
+   "precio": 335.09,
+   "pct": -5.0,
    "moneda": "USD"
   },
   {
    "tick": "IBIT",
    "nombre": "iShares Bitcoin",
-   "precio": 24.21,
-   "pct": -14.68,
+   "precio": 24.76,
+   "pct": -12.72,
    "moneda": "USD"
   },
   {
    "tick": "AAPL",
    "nombre": "Apple",
-   "precio": 324.68,
-   "pct": -7.83,
+   "precio": 326.57,
+   "pct": -7.3,
    "moneda": "USD"
   },
   {
    "tick": "MSFT",
    "nombre": "Microsoft",
-   "precio": 424.75,
-   "pct": -7.24,
+   "precio": 422.29,
+   "pct": -7.77,
    "moneda": "USD"
   },
   {
    "tick": "NVDA",
    "nombre": "Nvidia",
-   "precio": 119.27,
-   "pct": -10.2,
+   "precio": 123.28,
+   "pct": -7.18,
    "moneda": "USD"
   },
   {
    "tick": "GOOGL",
    "nombre": "Alphabet",
-   "precio": 262.7,
-   "pct": -7.02,
+   "precio": 266.0,
+   "pct": -5.85,
    "moneda": "USD"
   },
   {
    "tick": "AMZN",
    "nombre": "Amazon",
-   "precio": 248.07,
-   "pct": -3.68,
+   "precio": 250.29,
+   "pct": -2.82,
    "moneda": "USD"
   },
   {
    "tick": "META",
    "nombre": "Meta",
-   "precio": 667.03,
-   "pct": 2.44,
+   "precio": 677.91,
+   "pct": 4.11,
    "moneda": "USD"
   },
   {
    "tick": "TSLA",
    "nombre": "Tesla",
-   "precio": 362.76,
-   "pct": 3.94,
+   "precio": 363.56,
+   "pct": 4.17,
    "moneda": "USD"
   },
   {
    "tick": "BRK-B",
    "nombre": "Berkshire",
-   "precio": 557.19,
-   "pct": -2.5,
+   "precio": 558.17,
+   "pct": -2.33,
    "moneda": "USD"
   },
   {
    "tick": "COST",
    "nombre": "Costco",
-   "precio": 1014.11,
-   "pct": -6.21,
+   "precio": 1013.51,
+   "pct": -6.26,
    "moneda": "USD"
   },
   {
    "tick": "JPM",
    "nombre": "JPMorgan",
-   "precio": 289.78,
-   "pct": -7.33,
+   "precio": 292.01,
+   "pct": -6.61,
    "moneda": "USD"
   },
   {
    "tick": "V",
    "nombre": "Visa",
-   "precio": 420.95,
-   "pct": -4.27,
+   "precio": 418.96,
+   "pct": -4.72,
    "moneda": "USD"
   },
   {
    "tick": "UNH",
    "nombre": "UnitedHealth",
-   "precio": 339.5,
-   "pct": -5.61,
+   "precio": 338.88,
+   "pct": -5.78,
    "moneda": "USD"
   }
  ],
  "noticias": [
   {
-   "titulo": "‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights",
-   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 16 Dec 2026 16:45:00 GMT"
-  },
-  {
-   "titulo": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-   "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+   "titulo": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+   "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
    "fuente": "CNBC",
-   "fecha": "Wed, 16 Dec 2026 16:44:28 GMT"
+   "fecha": "Wed, 16 Dec 2026 23:18:14 GMT"
   },
   {
-   "titulo": "Apple announces $8.5 billion deal with Micron for memory",
-   "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+   "titulo": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
    "fuente": "CNBC",
-   "fecha": "Wed, 16 Dec 2026 16:42:26 GMT"
-  },
-  {
-   "titulo": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
-   "url": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 16 Dec 2026 16:42:00 GMT"
+   "fecha": "Wed, 16 Dec 2026 23:10:02 GMT"
   },
   {
    "titulo": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
    "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
-   "fecha": "Wed, 16 Dec 2026 16:41:00 GMT"
+   "fecha": "Wed, 16 Dec 2026 22:48:00 GMT"
   },
   {
-   "titulo": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-   "fuente": "CNBC",
-   "fecha": "Wed, 16 Dec 2026 16:39:42 GMT"
-  },
-  {
-   "titulo": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-   "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-   "fuente": "CNBC",
-   "fecha": "Wed, 16 Dec 2026 16:39:34 GMT"
-  },
-  {
-   "titulo": "Your doctor is probably distracted. How to make them listen to you anyway.",
-   "url": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 16 Dec 2026 16:23:00 GMT"
-  },
-  {
-   "titulo": "Can the government, and billions of dollars, make flying safer and more efficient?",
-   "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-   "fuente": "CNBC",
-   "fecha": "Wed, 16 Dec 2026 16:20:01 GMT"
-  },
-  {
-   "titulo": "Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it",
-   "url": "https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 16 Dec 2026 16:04:00 GMT"
-  },
-  {
-   "titulo": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-   "url": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
-   "fuente": "CNBC",
-   "fecha": "Wed, 16 Dec 2026 16:03:55 GMT"
-  },
-  {
-   "titulo": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-   "fuente": "CNBC",
-   "fecha": "Wed, 16 Dec 2026 15:57:09 GMT"
-  },
-  {
-   "titulo": "Nvidia’s stock rallies, but the company’s challenges are mounting",
+   "titulo": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
    "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
-   "fecha": "Wed, 16 Dec 2026 15:55:00 GMT"
+   "fecha": "Wed, 16 Dec 2026 22:46:00 GMT"
   },
   {
-   "titulo": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
-   "url": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 16 Dec 2026 15:41:00 GMT"
+   "titulo": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+   "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+   "fuente": "CNBC",
+   "fecha": "Wed, 16 Dec 2026 22:45:46 GMT"
   },
   {
-   "titulo": "Rand Paul’s new proposal: No Social Security for the children of rich people",
-   "url": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 16 Dec 2026 15:32:00 GMT"
+   "titulo": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "fuente": "CNBC",
+   "fecha": "Wed, 16 Dec 2026 22:44:02 GMT"
   },
   {
-   "titulo": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
-   "url": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
+   "titulo": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+   "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+   "fuente": "CNBC",
+   "fecha": "Wed, 16 Dec 2026 22:11:21 GMT"
+  },
+  {
+   "titulo": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+   "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
-   "fecha": "Wed, 16 Dec 2026 15:28:00 GMT"
+   "fecha": "Wed, 16 Dec 2026 21:54:00 GMT"
+  },
+  {
+   "titulo": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+   "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 16 Dec 2026 21:41:00 GMT"
+  },
+  {
+   "titulo": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+   "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+   "fuente": "CNBC",
+   "fecha": "Wed, 16 Dec 2026 21:18:51 GMT"
+  },
+  {
+   "titulo": "Howard Lutnick will testify Thursday. He's already started answering questions",
+   "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+   "fuente": "CNBC",
+   "fecha": "Wed, 16 Dec 2026 21:15:47 GMT"
+  },
+  {
+   "titulo": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 16 Dec 2026 21:15:00 GMT"
+  },
+  {
+   "titulo": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+   "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 16 Dec 2026 21:13:00 GMT"
+  },
+  {
+   "titulo": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
+   "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+   "fuente": "CNBC",
+   "fecha": "Wed, 16 Dec 2026 21:00:15 GMT"
+  },
+  {
+   "titulo": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 16 Dec 2026 21:00:00 GMT"
+  },
+  {
+   "titulo": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
+   "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 16 Dec 2026 20:46:00 GMT"
+  },
+  {
+   "titulo": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+   "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+   "fuente": "CNBC",
+   "fecha": "Wed, 16 Dec 2026 20:33:01 GMT"
+  },
+  {
+   "titulo": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
+   "url": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 16 Dec 2026 20:23:00 GMT"
+  },
+  {
+   "titulo": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+   "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
+   "fuente": "CNBC",
+   "fecha": "Wed, 16 Dec 2026 19:40:34 GMT"
+  },
+  {
+   "titulo": "Missed retirement withdrawals cost Americans over $1 billion a year. Here’s an easy fix.",
+   "url": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 16 Dec 2026 19:12:00 GMT"
   },
   {
    "titulo": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
@@ -536,34 +560,10 @@
    "fecha": "Wed, 16 Dec 2026 15:27:07 GMT"
   },
   {
-   "titulo": "Two battered silver miners are joining forces in a $2.6 billion deal. Here’s what it means for the beaten-down metal.",
-   "url": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 16 Dec 2026 14:59:00 GMT"
-  },
-  {
-   "titulo": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-   "fuente": "CNBC",
-   "fecha": "Wed, 16 Dec 2026 14:37:13 GMT"
-  },
-  {
-   "titulo": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
-   "url": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
-   "fuente": "CNBC",
-   "fecha": "Wed, 16 Dec 2026 14:00:01 GMT"
-  },
-  {
    "titulo": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
    "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
    "fuente": "CNBC",
    "fecha": "Wed, 16 Dec 2026 12:55:28 GMT"
-  },
-  {
-   "titulo": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-   "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-   "fuente": "CNBC",
-   "fecha": "Wed, 16 Dec 2026 12:44:33 GMT"
   }
  ],
  "videos": [
@@ -677,7 +677,7 @@
   }
  ],
  "directos": [],
- "ts": "2026-12-16T16:50:56Z",
+ "ts": "2026-12-16T23:21:04Z",
  "fallas": [
   "videos",
   "directos"
