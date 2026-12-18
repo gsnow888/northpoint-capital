@@ -215,51 +215,51 @@
   {
    "sym": "NQ",
    "nombre": "Nasdaq 100",
-   "precio": 27399.5,
-   "cambio": 1412.25,
-   "pct": 5.43
+   "precio": 27598.75,
+   "cambio": 1611.5,
+   "pct": 6.2
   },
   {
    "sym": "ES",
    "nombre": "S&P 500",
-   "precio": 7226.75,
-   "cambio": 235.0,
-   "pct": 3.36
+   "precio": 7254.0,
+   "cambio": 262.25,
+   "pct": 3.75
   },
   {
    "sym": "GC",
    "nombre": "Oro",
-   "precio": 3694.5,
-   "cambio": 4.9,
-   "pct": 0.13
+   "precio": 3668.6,
+   "cambio": -21.0,
+   "pct": -0.57
   },
   {
    "sym": "CL",
    "nombre": "Crudo WTI",
-   "precio": 80.68,
-   "cambio": 3.16,
-   "pct": 4.08
+   "precio": 80.22,
+   "cambio": 2.7,
+   "pct": 3.48
   },
   {
    "sym": "RTY",
    "nombre": "Russell 2000",
-   "precio": 2682.5,
-   "cambio": 59.3,
-   "pct": 2.26
+   "precio": 2689.3,
+   "cambio": 66.1,
+   "pct": 2.52
   },
   {
    "sym": "YM",
    "nombre": "Dow 30",
-   "precio": 49310.0,
-   "cambio": 752.0,
-   "pct": 1.55
+   "precio": 49413.0,
+   "cambio": 855.0,
+   "pct": 1.76
   },
   {
    "sym": "BTC",
    "nombre": "Bitcoin CME",
-   "precio": 44815.0,
-   "cambio": -1710.0,
-   "pct": -3.68
+   "precio": 44515.0,
+   "cambio": -2010.0,
+   "pct": -4.32
   }
  ],
  "acciones": [
@@ -434,28 +434,70 @@
  ],
  "noticias": [
   {
-   "titulo": "How managers can coach their teams as AI changes the job",
-   "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+   "titulo": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
    "fuente": "CNBC",
-   "fecha": "Fri, 18 Dec 2026 05:01:01 GMT"
+   "fecha": "Fri, 18 Dec 2026 12:10:24 GMT"
   },
   {
-   "titulo": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "titulo": "Airlines bet on the rich like never before to fuel profits for years to come",
+   "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
    "fuente": "CNBC",
-   "fecha": "Fri, 18 Dec 2026 03:58:03 GMT"
+   "fecha": "Fri, 18 Dec 2026 12:00:01 GMT"
+  },
+  {
+   "titulo": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+   "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+   "fuente": "CNBC",
+   "fecha": "Fri, 18 Dec 2026 12:00:01 GMT"
+  },
+  {
+   "titulo": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
+   "url": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Fri, 18 Dec 2026 12:00:00 GMT"
+  },
+  {
+   "titulo": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+   "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+   "fuente": "CNBC",
+   "fecha": "Fri, 18 Dec 2026 11:51:24 GMT"
+  },
+  {
+   "titulo": "AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
+   "url": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Fri, 18 Dec 2026 11:40:00 GMT"
+  },
+  {
+   "titulo": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "fuente": "CNBC",
+   "fecha": "Fri, 18 Dec 2026 11:36:18 GMT"
+  },
+  {
+   "titulo": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+   "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+   "fuente": "CNBC",
+   "fecha": "Fri, 18 Dec 2026 10:34:01 GMT"
+  },
+  {
+   "titulo": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
+   "url": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Fri, 18 Dec 2026 10:16:00 GMT"
   },
   {
    "titulo": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
    "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
-   "fecha": "Fri, 18 Dec 2026 02:46:00 GMT"
+   "fecha": "Fri, 18 Dec 2026 10:14:00 GMT"
   },
   {
-   "titulo": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
-   "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-   "fuente": "CNBC",
-   "fecha": "Fri, 18 Dec 2026 01:48:52 GMT"
+   "titulo": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+   "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Fri, 18 Dec 2026 09:07:00 GMT"
   },
   {
    "titulo": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -476,10 +518,10 @@
    "fecha": "Fri, 18 Dec 2026 00:00:00 GMT"
   },
   {
-   "titulo": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "titulo": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+   "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
    "fuente": "CNBC",
-   "fecha": "Thu, 17 Dec 2026 23:21:06 GMT"
+   "fecha": "Thu, 17 Dec 2026 23:33:36 GMT"
   },
   {
    "titulo": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -488,46 +530,22 @@
    "fecha": "Thu, 17 Dec 2026 23:18:00 GMT"
   },
   {
-   "titulo": "FDA approves Novo's next-generation obesity injection, Glemway",
-   "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-   "fuente": "CNBC",
-   "fecha": "Thu, 17 Dec 2026 23:15:12 GMT"
-  },
-  {
    "titulo": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
    "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
    "fecha": "Thu, 17 Dec 2026 23:11:00 GMT"
   },
   {
-   "titulo": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
-   "url": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Thu, 17 Dec 2026 23:07:00 GMT"
-  },
-  {
-   "titulo": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
-   "url": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Thu, 17 Dec 2026 22:51:00 GMT"
-  },
-  {
-   "titulo": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Thu, 17 Dec 2026 21:44:00 GMT"
-  },
-  {
-   "titulo": "NYC Council passes delivery bill that targets Amazon’s package network",
-   "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "titulo": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+   "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
    "fuente": "CNBC",
-   "fecha": "Thu, 17 Dec 2026 21:33:21 GMT"
+   "fecha": "Thu, 17 Dec 2026 22:15:31 GMT"
   },
   {
-   "titulo": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-   "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Thu, 17 Dec 2026 21:28:00 GMT"
+   "titulo": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+   "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+   "fuente": "CNBC",
+   "fecha": "Thu, 17 Dec 2026 21:40:31 GMT"
   },
   {
    "titulo": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
@@ -542,28 +560,10 @@
    "fecha": "Thu, 17 Dec 2026 20:56:22 GMT"
   },
   {
-   "titulo": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-   "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+   "titulo": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+   "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
    "fuente": "CNBC",
-   "fecha": "Thu, 17 Dec 2026 19:58:18 GMT"
-  },
-  {
-   "titulo": "Nvidia options did something interesting during Lutnick's testimony",
-   "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
-   "fuente": "CNBC",
-   "fecha": "Thu, 17 Dec 2026 19:19:18 GMT"
-  },
-  {
-   "titulo": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
-   "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-   "fuente": "CNBC",
-   "fecha": "Thu, 17 Dec 2026 19:15:04 GMT"
-  },
-  {
-   "titulo": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-   "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-   "fuente": "CNBC",
-   "fecha": "Thu, 17 Dec 2026 08:56:23 GMT"
+   "fecha": "Thu, 17 Dec 2026 20:54:19 GMT"
   }
  ],
  "videos": [
@@ -677,7 +677,7 @@
   }
  ],
  "directos": [],
- "ts": "2026-12-18T05:53:45Z",
+ "ts": "2026-12-18T12:12:15Z",
  "fallas": [
   "videos",
   "directos"
