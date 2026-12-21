@@ -45,51 +45,51 @@
   {
    "sym": "NQ",
    "nombre": "Nasdaq 100",
-   "precio": 28018.5,
-   "cambio": 2270.0,
-   "pct": 8.82
+   "precio": 28280.25,
+   "cambio": 2031.25,
+   "pct": 7.74
   },
   {
    "sym": "ES",
    "nombre": "S&P 500",
-   "precio": 7357.25,
-   "cambio": 458.25,
-   "pct": 6.64
+   "precio": 7394.0,
+   "cambio": 421.75,
+   "pct": 6.05
   },
   {
    "sym": "GC",
    "nombre": "Oro",
-   "precio": 3687.9,
-   "cambio": -50.2,
-   "pct": -1.34
+   "precio": 3661.9,
+   "cambio": 23.1,
+   "pct": 0.63
   },
   {
    "sym": "CL",
    "nombre": "Crudo WTI",
-   "precio": 81.2,
-   "cambio": 5.12,
-   "pct": 6.73
+   "precio": 80.52,
+   "cambio": 2.18,
+   "pct": 2.78
   },
   {
    "sym": "RTY",
    "nombre": "Russell 2000",
-   "precio": 2703.0,
-   "cambio": 114.4,
-   "pct": 4.42
+   "precio": 2709.6,
+   "cambio": 102.6,
+   "pct": 3.94
   },
   {
    "sym": "YM",
    "nombre": "Dow 30",
-   "precio": 49934.0,
-   "cambio": 2177.0,
-   "pct": 4.56
+   "precio": 49997.0,
+   "cambio": 2061.0,
+   "pct": 4.3
   },
   {
    "sym": "BTC",
    "nombre": "Bitcoin CME",
-   "precio": 45940.0,
-   "cambio": 525.0,
-   "pct": 1.16
+   "precio": 45590.0,
+   "cambio": 1765.0,
+   "pct": 4.03
   }
  ],
  "acciones": [
@@ -267,19 +267,61 @@
    "titulo": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
    "fuente": "CNBC",
-   "fecha": "Mon, 21 Dec 2026 01:35:58 GMT"
+   "fecha": "Mon, 21 Dec 2026 08:28:12 GMT"
   },
   {
-   "titulo": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
-   "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
-   "fuente": "CNBC",
-   "fecha": "Sun, 20 Dec 2026 23:45:53 GMT"
+   "titulo": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
+   "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Mon, 21 Dec 2026 08:26:00 GMT"
   },
   {
-   "titulo": "SpaceX aborts Starship test flight due to fuel leak",
-   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "titulo": "Treasury yields hold steady as holiday-shortened week begins",
+   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
    "fuente": "CNBC",
-   "fecha": "Sun, 20 Dec 2026 22:39:30 GMT"
+   "fecha": "Mon, 21 Dec 2026 07:40:59 GMT"
+  },
+  {
+   "titulo": "War, upsets and upheaval: Defining geopolitical moments of 2026",
+   "url": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+   "fuente": "CNBC",
+   "fecha": "Mon, 21 Dec 2026 07:22:50 GMT"
+  },
+  {
+   "titulo": "Investors are betting on a bond bounce in 2027. Here's why",
+   "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+   "fuente": "CNBC",
+   "fecha": "Mon, 21 Dec 2026 06:00:01 GMT"
+  },
+  {
+   "titulo": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "fuente": "CNBC",
+   "fecha": "Mon, 21 Dec 2026 05:04:04 GMT"
+  },
+  {
+   "titulo": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Mon, 21 Dec 2026 04:30:00 GMT"
+  },
+  {
+   "titulo": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Mon, 21 Dec 2026 04:15:00 GMT"
+  },
+  {
+   "titulo": "Nvidia customer Megaspeed could face further action in Singapore",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "fuente": "CNBC",
+   "fecha": "Mon, 21 Dec 2026 03:38:01 GMT"
+  },
+  {
+   "titulo": "Annual defense bill fails for first time in over six decades",
+   "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
+   "fuente": "CNBC",
+   "fecha": "Sun, 20 Dec 2026 20:07:09 GMT"
   },
   {
    "titulo": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
@@ -292,24 +334,6 @@
    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
    "fuente": "CNBC",
    "fecha": "Sun, 20 Dec 2026 19:30:58 GMT"
-  },
-  {
-   "titulo": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-   "fuente": "CNBC",
-   "fecha": "Sun, 20 Dec 2026 18:18:29 GMT"
-  },
-  {
-   "titulo": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Sun, 20 Dec 2026 17:05:00 GMT"
-  },
-  {
-   "titulo": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Sun, 20 Dec 2026 16:45:00 GMT"
   },
   {
    "titulo": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
@@ -330,12 +354,6 @@
    "fecha": "Sun, 20 Dec 2026 14:00:00 GMT"
   },
   {
-   "titulo": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-   "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-   "fuente": "CNBC",
-   "fecha": "Sun, 20 Dec 2026 13:26:34 GMT"
-  },
-  {
    "titulo": "Running shoes are booming. Wall Street isn't sold",
    "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
    "fuente": "CNBC",
@@ -346,18 +364,6 @@
    "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
    "fecha": "Sun, 20 Dec 2026 13:00:00 GMT"
-  },
-  {
-   "titulo": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-   "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-   "fuente": "CNBC",
-   "fecha": "Sun, 20 Dec 2026 12:45:45 GMT"
-  },
-  {
-   "titulo": "New Berkshire buys push its Delta stake above 10%",
-   "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-   "fuente": "CNBC",
-   "fecha": "Sun, 20 Dec 2026 12:30:21 GMT"
   },
   {
    "titulo": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -376,12 +382,6 @@
    "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
    "fecha": "Sat, 19 Dec 2026 20:00:00 GMT"
-  },
-  {
-   "titulo": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Sat, 19 Dec 2026 19:31:00 GMT"
   },
   {
    "titulo": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
@@ -507,7 +507,7 @@
   }
  ],
  "directos": [],
- "ts": "2026-12-21T01:53:22Z",
+ "ts": "2026-12-21T08:33:40Z",
  "fallas": [
   "videos",
   "directos"
