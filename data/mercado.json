@@ -45,313 +45,337 @@
   {
    "sym": "NQ",
    "nombre": "Nasdaq 100",
-   "precio": 28117.75,
-   "cambio": 1868.75,
-   "pct": 7.12
+   "precio": 28164.5,
+   "cambio": 1915.5,
+   "pct": 7.3
   },
   {
    "sym": "ES",
    "nombre": "S&P 500",
-   "precio": 7408.75,
-   "cambio": 436.5,
-   "pct": 6.26
+   "precio": 7415.5,
+   "cambio": 443.25,
+   "pct": 6.36
   },
   {
    "sym": "GC",
    "nombre": "Oro",
-   "precio": 3638.6,
-   "cambio": -0.2,
-   "pct": -0.01
+   "precio": 3635.9,
+   "cambio": -2.9,
+   "pct": -0.08
   },
   {
    "sym": "CL",
    "nombre": "Crudo WTI",
-   "precio": 81.15,
-   "cambio": 2.81,
-   "pct": 3.59
+   "precio": 81.78,
+   "cambio": 3.44,
+   "pct": 4.39
   },
   {
    "sym": "RTY",
    "nombre": "Russell 2000",
-   "precio": 2713.8,
-   "cambio": 106.8,
-   "pct": 4.1
+   "precio": 2717.6,
+   "cambio": 110.6,
+   "pct": 4.24
   },
   {
    "sym": "YM",
    "nombre": "Dow 30",
-   "precio": 50183.0,
-   "cambio": 2247.0,
-   "pct": 4.69
+   "precio": 50240.0,
+   "cambio": 2304.0,
+   "pct": 4.81
   },
   {
    "sym": "BTC",
    "nombre": "Bitcoin CME",
-   "precio": 44875.0,
-   "cambio": 1050.0,
-   "pct": 2.4
+   "precio": 44965.0,
+   "cambio": 1140.0,
+   "pct": 2.6
   }
  ],
  "acciones": [
   {
    "tick": "VT",
    "nombre": "Vanguard Total World",
-   "precio": 149.06,
-   "pct": 3.05,
+   "precio": 149.3,
+   "pct": 3.21,
    "moneda": "USD"
   },
   {
    "tick": "VOO",
    "nombre": "Vanguard S&P 500",
-   "precio": 671.66,
-   "pct": 4.78,
+   "precio": 672.5,
+   "pct": 4.91,
    "moneda": "USD"
   },
   {
    "tick": "VTI",
    "nombre": "Vanguard Total US",
-   "precio": 361.4,
-   "pct": 4.89,
+   "precio": 361.91,
+   "pct": 5.04,
    "moneda": "USD"
   },
   {
    "tick": "VXUS",
    "nombre": "Vanguard Internacional",
-   "precio": 77.39,
-   "pct": -0.05,
+   "precio": 77.59,
+   "pct": 0.22,
    "moneda": "USD"
   },
   {
    "tick": "QQQ",
    "nombre": "Invesco Nasdaq 100",
-   "precio": 675.92,
-   "pct": 6.98,
+   "precio": 677.99,
+   "pct": 7.31,
    "moneda": "USD"
   },
   {
    "tick": "SPY",
    "nombre": "SPDR S&P 500",
-   "precio": 730.51,
-   "pct": 4.74,
+   "precio": 731.48,
+   "pct": 4.88,
    "moneda": "USD"
   },
   {
    "tick": "BND",
    "nombre": "Vanguard Bonos US",
    "precio": 70.72,
-   "pct": -1.11,
+   "pct": -1.1,
    "moneda": "USD"
   },
   {
    "tick": "SCHD",
    "nombre": "Schwab Dividendos",
-   "precio": 34.14,
-   "pct": 1.52,
+   "precio": 34.19,
+   "pct": 1.67,
    "moneda": "USD"
   },
   {
    "tick": "VNQ",
    "nombre": "Vanguard Inmobiliario",
-   "precio": 95.52,
-   "pct": 0.74,
+   "precio": 95.44,
+   "pct": 0.65,
    "moneda": "USD"
   },
   {
    "tick": "IEMG",
    "nombre": "iShares Emergentes",
-   "precio": 69.83,
-   "pct": 1.17,
+   "precio": 70.11,
+   "pct": 1.58,
    "moneda": "USD"
   },
   {
    "tick": "GLD",
    "nombre": "SPDR Oro",
-   "precio": 331.09,
-   "pct": -1.27,
+   "precio": 331.29,
+   "pct": -1.21,
    "moneda": "USD"
   },
   {
    "tick": "IBIT",
    "nombre": "iShares Bitcoin",
-   "precio": 25.31,
-   "pct": -3.75,
+   "precio": 25.27,
+   "pct": -3.92,
    "moneda": "USD"
   },
   {
    "tick": "AAPL",
    "nombre": "Apple",
-   "precio": 341.04,
-   "pct": 2.51,
+   "precio": 342.01,
+   "pct": 2.81,
    "moneda": "USD"
   },
   {
    "tick": "MSFT",
    "nombre": "Microsoft",
-   "precio": 461.33,
-   "pct": 7.74,
+   "precio": 458.76,
+   "pct": 7.14,
    "moneda": "USD"
   },
   {
    "tick": "NVDA",
    "nombre": "Nvidia",
-   "precio": 142.06,
-   "pct": 14.91,
+   "precio": 141.44,
+   "pct": 14.42,
    "moneda": "USD"
   },
   {
    "tick": "GOOGL",
    "nombre": "Alphabet",
-   "precio": 290.14,
-   "pct": 8.83,
+   "precio": 290.16,
+   "pct": 8.84,
    "moneda": "USD"
   },
   {
    "tick": "AMZN",
    "nombre": "Amazon",
-   "precio": 268.48,
-   "pct": 6.0,
+   "precio": 269.62,
+   "pct": 6.45,
    "moneda": "USD"
   },
   {
    "tick": "META",
    "nombre": "Meta",
-   "precio": 724.06,
-   "pct": 9.85,
+   "precio": 722.49,
+   "pct": 9.61,
    "moneda": "USD"
   },
   {
    "tick": "TSLA",
    "nombre": "Tesla",
-   "precio": 393.92,
-   "pct": 8.65,
+   "precio": 391.54,
+   "pct": 7.99,
    "moneda": "USD"
   },
   {
    "tick": "BRK-B",
    "nombre": "Berkshire",
-   "precio": 575.95,
-   "pct": 2.6,
+   "precio": 577.74,
+   "pct": 2.91,
    "moneda": "USD"
   },
   {
    "tick": "COST",
    "nombre": "Costco",
-   "precio": 1028.69,
-   "pct": -0.76,
+   "precio": 1030.56,
+   "pct": -0.58,
    "moneda": "USD"
   },
   {
    "tick": "JPM",
    "nombre": "JPMorgan",
-   "precio": 306.11,
-   "pct": 4.09,
+   "precio": 305.93,
+   "pct": 4.03,
    "moneda": "USD"
   },
   {
    "tick": "V",
    "nombre": "Visa",
-   "precio": 432.31,
-   "pct": 0.84,
+   "precio": 432.7,
+   "pct": 0.94,
    "moneda": "USD"
   },
   {
    "tick": "UNH",
    "nombre": "UnitedHealth",
-   "precio": 347.27,
-   "pct": 2.19,
+   "precio": 348.73,
+   "pct": 2.62,
    "moneda": "USD"
   }
  ],
  "noticias": [
   {
-   "titulo": "That pre-Christmas bump isn’t a ‘Santa Claus rally’ — here’s why the difference matters for your money",
-   "url": "https://www.marketwatch.com/story/that-pre-christmas-bump-isnt-a-santa-claus-rally-heres-why-the-difference-matters-for-your-money-6c15acd0?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Mon, 21 Dec 2026 18:03:00 GMT"
-  },
-  {
-   "titulo": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-   "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Mon, 21 Dec 2026 18:02:00 GMT"
-  },
-  {
-   "titulo": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-   "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Mon, 21 Dec 2026 17:45:00 GMT"
-  },
-  {
-   "titulo": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-   "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Mon, 21 Dec 2026 17:39:00 GMT"
-  },
-  {
-   "titulo": "13 bargain stocks that are prime plays on the AI buildout, according to a veteran value investor",
-   "url": "https://www.marketwatch.com/story/13-bargain-stocks-that-are-prime-plays-on-the-ai-buildout-according-to-a-veteran-value-investor-ae397ef5?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Mon, 21 Dec 2026 17:32:00 GMT"
-  },
-  {
-   "titulo": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-   "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Mon, 21 Dec 2026 17:30:00 GMT"
-  },
-  {
-   "titulo": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
-   "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Mon, 21 Dec 2026 17:21:00 GMT"
-  },
-  {
-   "titulo": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "titulo": "Nike ends lifetime deal with Kevin Durant",
+   "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
    "fuente": "CNBC",
-   "fecha": "Mon, 21 Dec 2026 17:09:46 GMT"
-  },
-  {
-   "titulo": "Coinbase CEO says most crypto tokens are ‘noise and speculation’",
-   "url": "https://www.marketwatch.com/story/coinbase-ceo-says-most-crypto-tokens-are-noise-and-speculation-cab203dc?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Mon, 21 Dec 2026 17:07:00 GMT"
-  },
-  {
-   "titulo": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
-   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "fuente": "CNBC",
-   "fecha": "Mon, 21 Dec 2026 17:05:01 GMT"
+   "fecha": "Tue, 22 Dec 2026 00:41:06 GMT"
   },
   {
    "titulo": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
    "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
-   "fecha": "Mon, 21 Dec 2026 17:00:00 GMT"
+   "fecha": "Mon, 21 Dec 2026 23:45:00 GMT"
   },
   {
-   "titulo": "Capital One to buy Cars.com for about $993 million",
-   "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "titulo": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
    "fuente": "CNBC",
-   "fecha": "Mon, 21 Dec 2026 16:36:03 GMT"
+   "fecha": "Mon, 21 Dec 2026 23:37:11 GMT"
   },
   {
-   "titulo": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+   "titulo": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Mon, 21 Dec 2026 23:35:00 GMT"
+  },
+  {
+   "titulo": "Is it fair to ask a family member for a loan right before Christmas?",
+   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Mon, 21 Dec 2026 23:30:00 GMT"
+  },
+  {
+   "titulo": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+   "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Mon, 21 Dec 2026 23:25:00 GMT"
+  },
+  {
+   "titulo": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
+   "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Mon, 21 Dec 2026 22:47:00 GMT"
+  },
+  {
+   "titulo": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "fuente": "CNBC",
+   "fecha": "Mon, 21 Dec 2026 22:08:11 GMT"
+  },
+  {
+   "titulo": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
    "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
-   "fecha": "Mon, 21 Dec 2026 16:10:00 GMT"
+   "fecha": "Mon, 21 Dec 2026 22:07:00 GMT"
   },
   {
-   "titulo": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "titulo": "Christmas tree indicator points to cautious consumer spending",
+   "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
    "fuente": "CNBC",
-   "fecha": "Mon, 21 Dec 2026 16:02:38 GMT"
+   "fecha": "Mon, 21 Dec 2026 21:47:30 GMT"
   },
   {
-   "titulo": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "titulo": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+   "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Mon, 21 Dec 2026 21:47:00 GMT"
+  },
+  {
+   "titulo": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+   "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Mon, 21 Dec 2026 21:32:00 GMT"
+  },
+  {
+   "titulo": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+   "url": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Mon, 21 Dec 2026 21:30:00 GMT"
+  },
+  {
+   "titulo": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
    "fuente": "CNBC",
-   "fecha": "Mon, 21 Dec 2026 15:53:48 GMT"
+   "fecha": "Mon, 21 Dec 2026 21:07:17 GMT"
+  },
+  {
+   "titulo": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "fuente": "CNBC",
+   "fecha": "Mon, 21 Dec 2026 21:04:44 GMT"
+  },
+  {
+   "titulo": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+   "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+   "fuente": "CNBC",
+   "fecha": "Mon, 21 Dec 2026 20:06:21 GMT"
+  },
+  {
+   "titulo": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+   "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Mon, 21 Dec 2026 20:00:00 GMT"
+  },
+  {
+   "titulo": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+   "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+   "fuente": "CNBC",
+   "fecha": "Mon, 21 Dec 2026 19:52:12 GMT"
+  },
+  {
+   "titulo": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+   "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+   "fuente": "CNBC",
+   "fecha": "Mon, 21 Dec 2026 18:45:08 GMT"
   },
   {
    "titulo": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
@@ -364,30 +388,6 @@
    "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
    "fuente": "CNBC",
    "fecha": "Mon, 21 Dec 2026 14:37:49 GMT"
-  },
-  {
-   "titulo": "Duke signs jersey patch deal with AI startup Serval",
-   "url": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
-   "fuente": "CNBC",
-   "fecha": "Mon, 21 Dec 2026 14:00:02 GMT"
-  },
-  {
-   "titulo": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-   "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-   "fuente": "CNBC",
-   "fecha": "Mon, 21 Dec 2026 12:26:24 GMT"
-  },
-  {
-   "titulo": "Higher yields are only half the story. Why bond pros see more upside in 2027",
-   "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
-   "fuente": "CNBC",
-   "fecha": "Mon, 21 Dec 2026 10:29:41 GMT"
-  },
-  {
-   "titulo": "Annual defense bill fails for first time in over six decades",
-   "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
-   "fuente": "CNBC",
-   "fecha": "Sun, 20 Dec 2026 20:07:09 GMT"
   },
   {
    "titulo": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
@@ -507,7 +507,7 @@
   }
  ],
  "directos": [],
- "ts": "2026-12-21T18:11:40Z",
+ "ts": "2026-12-22T00:48:05Z",
  "fallas": [
   "videos",
   "directos"
