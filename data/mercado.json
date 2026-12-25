@@ -264,6 +264,12 @@
  ],
  "noticias": [
   {
+   "titulo": "Copper faces a $332 billion mining investment gap even as prices slide",
+   "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+   "fuente": "CNBC",
+   "fecha": "Fri, 25 Dec 2026 02:26:05 GMT"
+  },
+  {
    "titulo": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
    "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
    "fuente": "CNBC",
@@ -370,12 +376,6 @@
    "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
    "fuente": "CNBC",
    "fecha": "Wed, 23 Dec 2026 22:19:53 GMT"
-  },
-  {
-   "titulo": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-   "fuente": "CNBC",
-   "fecha": "Wed, 23 Dec 2026 22:12:49 GMT"
   },
   {
    "titulo": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
@@ -507,7 +507,7 @@
   }
  ],
  "directos": [],
- "ts": "2026-12-25T01:07:42Z",
+ "ts": "2026-12-25T07:44:56Z",
  "fallas": [
   "videos",
   "directos"
