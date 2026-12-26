@@ -1,4 +1,4 @@
-:HL["/longevity/_next/static/chunks/1140z-fuwxbhz.css","style"]
+:HL["/longevity/_next/static/chunks/1abxw9bsai-1s.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"xUON_uSbB7G9_Txy8WVaX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"dP77kf8CtJrFCbl-arwzd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
