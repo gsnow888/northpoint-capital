@@ -264,6 +264,12 @@
  ],
  "noticias": [
   {
+   "titulo": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+   "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+   "fuente": "CNBC",
+   "fecha": "Sat, 26 Dec 2026 06:00:01 GMT"
+  },
+  {
    "titulo": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
@@ -318,6 +324,12 @@
    "fecha": "Fri, 25 Dec 2026 02:26:05 GMT"
   },
   {
+   "titulo": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+   "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+   "fuente": "CNBC",
+   "fecha": "Fri, 25 Dec 2026 01:00:01 GMT"
+  },
+  {
    "titulo": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
    "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
    "fuente": "CNBC",
@@ -370,18 +382,6 @@
    "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
    "fuente": "CNBC",
    "fecha": "Thu, 24 Dec 2026 13:15:01 GMT"
-  },
-  {
-   "titulo": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-   "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-   "fuente": "CNBC",
-   "fecha": "Wed, 23 Dec 2026 22:19:53 GMT"
-  },
-  {
-   "titulo": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-   "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-   "fuente": "CNBC",
-   "fecha": "Wed, 23 Dec 2026 21:55:01 GMT"
   },
   {
    "titulo": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
@@ -507,7 +507,7 @@
   }
  ],
  "directos": [],
- "ts": "2026-12-26T00:58:28Z",
+ "ts": "2026-12-26T07:08:38Z",
  "fallas": [
   "videos",
   "directos"
