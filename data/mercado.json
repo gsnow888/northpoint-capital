@@ -15,51 +15,51 @@
   {
    "sym": "NQ",
    "nombre": "Nasdaq 100",
-   "precio": 28246.5,
-   "cambio": 69.0,
-   "pct": 0.24
+   "precio": 28128.0,
+   "cambio": -49.5,
+   "pct": -0.18
   },
   {
    "sym": "ES",
    "nombre": "S&P 500",
-   "precio": 7490.25,
-   "cambio": 75.5,
-   "pct": 1.02
+   "precio": 7472.5,
+   "cambio": 57.75,
+   "pct": 0.78
   },
   {
    "sym": "GC",
    "nombre": "Oro",
-   "precio": 3651.5,
-   "cambio": 15.6,
-   "pct": 0.43
+   "precio": 3631.8,
+   "cambio": -4.1,
+   "pct": -0.11
   },
   {
    "sym": "CL",
    "nombre": "Crudo WTI",
-   "precio": 80.63,
-   "cambio": -1.31,
-   "pct": -1.6
+   "precio": 80.11,
+   "cambio": -1.83,
+   "pct": -2.23
   },
   {
    "sym": "RTY",
    "nombre": "Russell 2000",
-   "precio": 2718.5,
-   "cambio": 1.4,
-   "pct": 0.05
+   "precio": 2713.3,
+   "cambio": -3.8,
+   "pct": -0.14
   },
   {
    "sym": "YM",
    "nombre": "Dow 30",
-   "precio": 50857.0,
-   "cambio": 650.0,
-   "pct": 1.29
+   "precio": 50814.0,
+   "cambio": 607.0,
+   "pct": 1.21
   },
   {
    "sym": "BTC",
    "nombre": "Bitcoin CME",
-   "precio": 50100.0,
-   "cambio": 5435.0,
-   "pct": 12.17
+   "precio": 49360.0,
+   "cambio": 4695.0,
+   "pct": 10.51
   }
  ],
  "acciones": [
@@ -234,6 +234,48 @@
  ],
  "noticias": [
   {
+   "titulo": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Mon, 28 Dec 2026 00:30:00 GMT"
+  },
+  {
+   "titulo": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+   "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Mon, 28 Dec 2026 00:15:00 GMT"
+  },
+  {
+   "titulo": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+   "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+   "fuente": "CNBC",
+   "fecha": "Sun, 27 Dec 2026 23:54:57 GMT"
+  },
+  {
+   "titulo": "Trump says he will let export-control bill become law without his signature",
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "fuente": "CNBC",
+   "fecha": "Sun, 27 Dec 2026 22:58:31 GMT"
+  },
+  {
+   "titulo": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+   "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Sun, 27 Dec 2026 22:56:00 GMT"
+  },
+  {
+   "titulo": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+   "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+   "fuente": "CNBC",
+   "fecha": "Sun, 27 Dec 2026 22:45:36 GMT"
+  },
+  {
+   "titulo": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Sun, 27 Dec 2026 21:54:00 GMT"
+  },
+  {
    "titulo": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
    "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
@@ -258,22 +300,10 @@
    "fecha": "Sun, 27 Dec 2026 16:25:00 GMT"
   },
   {
-   "titulo": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Sun, 27 Dec 2026 15:30:00 GMT"
-  },
-  {
    "titulo": "Why history gives the stock market a 74.1% chance of rising again in 2027",
    "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
    "fuente": "MarketWatch",
    "fecha": "Sun, 27 Dec 2026 15:25:00 GMT"
-  },
-  {
-   "titulo": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
-   "url": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
-   "fuente": "CNBC",
-   "fecha": "Sun, 27 Dec 2026 14:15:01 GMT"
   },
   {
    "titulo": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
@@ -282,40 +312,16 @@
    "fecha": "Sun, 27 Dec 2026 14:15:00 GMT"
   },
   {
-   "titulo": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-   "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Sun, 27 Dec 2026 14:00:00 GMT"
-  },
-  {
    "titulo": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
    "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
    "fuente": "CNBC",
    "fecha": "Sun, 27 Dec 2026 13:42:06 GMT"
   },
   {
-   "titulo": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Sun, 27 Dec 2026 13:15:00 GMT"
-  },
-  {
-   "titulo": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
-   "url": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Sun, 27 Dec 2026 13:15:00 GMT"
-  },
-  {
    "titulo": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
    "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
    "fuente": "CNBC",
    "fecha": "Sun, 27 Dec 2026 06:00:01 GMT"
-  },
-  {
-   "titulo": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-   "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-   "fuente": "CNBC",
-   "fecha": "Sat, 26 Dec 2026 21:04:40 GMT"
   },
   {
    "titulo": "Buffett's children remain in control at Berkshire... for now",
@@ -328,24 +334,6 @@
    "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
    "fuente": "CNBC",
    "fecha": "Sat, 26 Dec 2026 06:00:01 GMT"
-  },
-  {
-   "titulo": "Copper faces a $332 billion mining investment gap even as prices slide",
-   "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-   "fuente": "CNBC",
-   "fecha": "Fri, 25 Dec 2026 02:26:05 GMT"
-  },
-  {
-   "titulo": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-   "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-   "fuente": "CNBC",
-   "fecha": "Fri, 25 Dec 2026 01:00:01 GMT"
-  },
-  {
-   "titulo": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-   "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-   "fuente": "CNBC",
-   "fecha": "Fri, 25 Dec 2026 00:22:25 GMT"
   }
  ],
  "videos": [
@@ -459,7 +447,7 @@
   }
  ],
  "directos": [],
- "ts": "2026-12-27T20:59:24Z",
+ "ts": "2026-12-28T00:54:03Z",
  "fallas": [
   "videos",
   "directos"
