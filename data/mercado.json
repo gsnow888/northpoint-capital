@@ -15,241 +15,313 @@
   {
    "sym": "NQ",
    "nombre": "Nasdaq 100",
-   "precio": 27792.5,
-   "cambio": -350.0,
-   "pct": -1.24
+   "precio": 27807.25,
+   "cambio": -335.25,
+   "pct": -1.19
   },
   {
    "sym": "ES",
    "nombre": "S&P 500",
-   "precio": 7392.25,
-   "cambio": -49.25,
-   "pct": -0.66
+   "precio": 7387.5,
+   "cambio": -54.0,
+   "pct": -0.73
   },
   {
    "sym": "GC",
    "nombre": "Oro",
-   "precio": 3528.6,
-   "cambio": -90.0,
-   "pct": -2.49
+   "precio": 3534.5,
+   "cambio": -84.1,
+   "pct": -2.32
   },
   {
    "sym": "CL",
    "nombre": "Crudo WTI",
-   "precio": 76.98,
-   "cambio": -4.31,
-   "pct": -5.3
+   "precio": 77.42,
+   "cambio": -3.87,
+   "pct": -4.76
   },
   {
    "sym": "RTY",
    "nombre": "Russell 2000",
-   "precio": 2663.3,
-   "cambio": -45.8,
-   "pct": -1.69
+   "precio": 2663.7,
+   "cambio": -45.4,
+   "pct": -1.68
   },
   {
    "sym": "YM",
    "nombre": "Dow 30",
-   "precio": 50394.0,
-   "cambio": -90.0,
-   "pct": -0.18
+   "precio": 50305.0,
+   "cambio": -179.0,
+   "pct": -0.35
   },
   {
    "sym": "BTC",
    "nombre": "Bitcoin CME",
-   "precio": 48535.0,
-   "cambio": 1370.0,
-   "pct": 2.9
+   "precio": 49935.0,
+   "cambio": 2770.0,
+   "pct": 5.87
   }
  ],
  "acciones": [
   {
    "tick": "VT",
    "nombre": "Vanguard Total World",
-   "precio": 149.05,
-   "pct": 0.17,
+   "precio": 148.98,
+   "pct": 0.12,
    "moneda": "USD"
   },
   {
    "tick": "VOO",
    "nombre": "Vanguard S&P 500",
-   "precio": 671.33,
-   "pct": 0.21,
+   "precio": 670.86,
+   "pct": 0.14,
    "moneda": "USD"
   },
   {
    "tick": "VTI",
    "nombre": "Vanguard Total US",
-   "precio": 359.74,
-   "pct": 0.17,
+   "precio": 359.52,
+   "pct": 0.11,
    "moneda": "USD"
   },
   {
    "tick": "VXUS",
    "nombre": "Vanguard Internacional",
-   "precio": 77.65,
-   "pct": 0.13,
+   "precio": 77.57,
+   "pct": 0.03,
    "moneda": "USD"
   },
   {
    "tick": "QQQ",
    "nombre": "Invesco Nasdaq 100",
-   "precio": 669.36,
-   "pct": 0.03,
+   "precio": 669.63,
+   "pct": 0.07,
    "moneda": "USD"
   },
   {
    "tick": "SPY",
    "nombre": "SPDR S&P 500",
-   "precio": 730.12,
-   "pct": 0.19,
+   "precio": 729.61,
+   "pct": 0.12,
    "moneda": "USD"
   },
   {
    "tick": "BND",
    "nombre": "Vanguard Bonos US",
-   "precio": 70.63,
-   "pct": -0.15,
+   "precio": 70.65,
+   "pct": -0.13,
    "moneda": "USD"
   },
   {
    "tick": "SCHD",
    "nombre": "Schwab Dividendos",
-   "precio": 34.78,
-   "pct": 1.28,
+   "precio": 34.71,
+   "pct": 1.08,
    "moneda": "USD"
   },
   {
    "tick": "VNQ",
    "nombre": "Vanguard Inmobiliario",
-   "precio": 96.43,
-   "pct": 0.39,
+   "precio": 96.1,
+   "pct": 0.04,
    "moneda": "USD"
   },
   {
    "tick": "IEMG",
    "nombre": "iShares Emergentes",
-   "precio": 68.69,
-   "pct": -0.6,
+   "precio": 68.64,
+   "pct": -0.68,
    "moneda": "USD"
   },
   {
    "tick": "GLD",
    "nombre": "SPDR Oro",
-   "precio": 322.36,
-   "pct": -2.22,
+   "precio": 322.23,
+   "pct": -2.26,
    "moneda": "USD"
   },
   {
    "tick": "IBIT",
    "nombre": "iShares Bitcoin",
-   "precio": 27.37,
-   "pct": 2.93,
+   "precio": 27.3,
+   "pct": 2.67,
    "moneda": "USD"
   },
   {
    "tick": "AAPL",
    "nombre": "Apple",
-   "precio": 338.17,
-   "pct": -0.99,
+   "precio": 339.98,
+   "pct": -0.46,
    "moneda": "USD"
   },
   {
    "tick": "MSFT",
    "nombre": "Microsoft",
-   "precio": 460.7,
-   "pct": 0.39,
+   "precio": 462.17,
+   "pct": 0.71,
    "moneda": "USD"
   },
   {
    "tick": "NVDA",
    "nombre": "Nvidia",
-   "precio": 136.78,
-   "pct": 1.37,
+   "precio": 136.67,
+   "pct": 1.29,
    "moneda": "USD"
   },
   {
    "tick": "GOOGL",
    "nombre": "Alphabet",
-   "precio": 281.26,
-   "pct": -2.99,
+   "precio": 282.05,
+   "pct": -2.71,
    "moneda": "USD"
   },
   {
    "tick": "AMZN",
    "nombre": "Amazon",
-   "precio": 271.39,
-   "pct": -0.53,
+   "precio": 271.84,
+   "pct": -0.36,
    "moneda": "USD"
   },
   {
    "tick": "META",
    "nombre": "Meta",
-   "precio": 703.57,
-   "pct": -3.89,
+   "precio": 705.19,
+   "pct": -3.67,
    "moneda": "USD"
   },
   {
    "tick": "TSLA",
    "nombre": "Tesla",
-   "precio": 384.64,
-   "pct": -1.92,
+   "precio": 387.54,
+   "pct": -1.18,
    "moneda": "USD"
   },
   {
    "tick": "BRK-B",
    "nombre": "Berkshire",
-   "precio": 591.89,
-   "pct": 1.32,
+   "precio": 591.36,
+   "pct": 1.23,
    "moneda": "USD"
   },
   {
    "tick": "COST",
    "nombre": "Costco",
-   "precio": 1051.17,
-   "pct": 0.33,
+   "precio": 1053.83,
+   "pct": 0.59,
    "moneda": "USD"
   },
   {
    "tick": "JPM",
    "nombre": "JPMorgan",
-   "precio": 308.7,
-   "pct": 0.39,
+   "precio": 308.22,
+   "pct": 0.23,
    "moneda": "USD"
   },
   {
    "tick": "V",
    "nombre": "Visa",
-   "precio": 444.63,
-   "pct": 1.35,
+   "precio": 443.11,
+   "pct": 1.0,
    "moneda": "USD"
   },
   {
    "tick": "UNH",
    "nombre": "UnitedHealth",
-   "precio": 350.65,
-   "pct": 1.9,
+   "precio": 349.5,
+   "pct": 1.57,
    "moneda": "USD"
   }
  ],
  "noticias": [
   {
+   "titulo": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+   "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+   "fuente": "CNBC",
+   "fecha": "Wed, 30 Dec 2026 23:13:14 GMT"
+  },
+  {
+   "titulo": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+   "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 30 Dec 2026 22:42:00 GMT"
+  },
+  {
    "titulo": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
    "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
    "fuente": "CNBC",
-   "fecha": "Wed, 30 Dec 2026 18:32:33 GMT"
+   "fecha": "Wed, 30 Dec 2026 22:21:39 GMT"
+  },
+  {
+   "titulo": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "fuente": "CNBC",
+   "fecha": "Wed, 30 Dec 2026 21:17:47 GMT"
+  },
+  {
+   "titulo": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+   "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 30 Dec 2026 20:21:00 GMT"
+  },
+  {
+   "titulo": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+   "url": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 30 Dec 2026 20:15:00 GMT"
+  },
+  {
+   "titulo": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+   "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 30 Dec 2026 20:11:00 GMT"
+  },
+  {
+   "titulo": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 30 Dec 2026 20:00:00 GMT"
+  },
+  {
+   "titulo": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 30 Dec 2026 20:00:00 GMT"
+  },
+  {
+   "titulo": "Prediction market traders are split on rate outlook for 2027",
+   "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+   "fuente": "CNBC",
+   "fecha": "Wed, 30 Dec 2026 19:47:49 GMT"
+  },
+  {
+   "titulo": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+   "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 30 Dec 2026 19:42:00 GMT"
+  },
+  {
+   "titulo": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+   "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 30 Dec 2026 19:41:00 GMT"
+  },
+  {
+   "titulo": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 30 Dec 2026 19:30:00 GMT"
+  },
+  {
+   "titulo": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+   "url": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Wed, 30 Dec 2026 19:28:00 GMT"
   },
   {
    "titulo": "Google says the Gemini hack was material. It hasn’t said why",
    "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
    "fuente": "CNBC",
    "fecha": "Wed, 30 Dec 2026 18:24:15 GMT"
-  },
-  {
-   "titulo": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 30 Dec 2026 18:15:00 GMT"
   },
   {
    "titulo": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
@@ -264,30 +336,6 @@
    "fecha": "Wed, 30 Dec 2026 17:39:28 GMT"
   },
   {
-   "titulo": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 30 Dec 2026 17:15:00 GMT"
-  },
-  {
-   "titulo": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
-   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 30 Dec 2026 17:02:00 GMT"
-  },
-  {
-   "titulo": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-   "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 30 Dec 2026 17:01:00 GMT"
-  },
-  {
-   "titulo": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
-   "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 30 Dec 2026 16:41:00 GMT"
-  },
-  {
    "titulo": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
    "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
    "fuente": "CNBC",
@@ -300,52 +348,10 @@
    "fecha": "Wed, 30 Dec 2026 16:35:48 GMT"
   },
   {
-   "titulo": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-   "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 30 Dec 2026 16:34:00 GMT"
-  },
-  {
-   "titulo": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-   "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 30 Dec 2026 16:04:00 GMT"
-  },
-  {
-   "titulo": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-   "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 30 Dec 2026 15:57:00 GMT"
-  },
-  {
-   "titulo": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-   "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 30 Dec 2026 15:56:00 GMT"
-  },
-  {
-   "titulo": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
-   "url": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Wed, 30 Dec 2026 15:33:00 GMT"
-  },
-  {
    "titulo": "Trump's Cuba strikes raise stakes for Rubio in 2028",
    "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
    "fuente": "CNBC",
    "fecha": "Wed, 30 Dec 2026 13:48:53 GMT"
-  },
-  {
-   "titulo": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "fuente": "CNBC",
-   "fecha": "Wed, 30 Dec 2026 13:48:35 GMT"
-  },
-  {
-   "titulo": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-   "fuente": "CNBC",
-   "fecha": "Wed, 30 Dec 2026 13:33:31 GMT"
   },
   {
    "titulo": "Bombshell court ruling takes down one of crypto’s hottest trades",
@@ -358,12 +364,6 @@
    "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
    "fuente": "CNBC",
    "fecha": "Wed, 30 Dec 2026 06:44:35 GMT"
-  },
-  {
-   "titulo": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-   "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
-   "fuente": "CNBC",
-   "fecha": "Tue, 29 Dec 2026 18:28:32 GMT"
   }
  ],
  "videos": [
@@ -477,7 +477,7 @@
   }
  ],
  "directos": [],
- "ts": "2026-12-30T18:32:45Z",
+ "ts": "2026-12-31T00:00:01Z",
  "fallas": [
   "videos",
   "directos"
