@@ -57,9 +57,9 @@
   {
    "sym": "BTC",
    "nombre": "Bitcoin CME",
-   "precio": 47085.0,
-   "cambio": -1765.0,
-   "pct": -3.61
+   "precio": 46815.0,
+   "cambio": -2035.0,
+   "pct": -4.17
   }
  ],
  "acciones": [
@@ -234,22 +234,94 @@
  ],
  "noticias": [
   {
+   "titulo": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
+   "url": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Sat, 02 Jan 2027 17:20:00 GMT"
+  },
+  {
+   "titulo": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question of 2026",
+   "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Sat, 02 Jan 2027 17:15:00 GMT"
+  },
+  {
+   "titulo": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Sat, 02 Jan 2027 17:00:00 GMT"
+  },
+  {
+   "titulo": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Sat, 02 Jan 2027 17:00:00 GMT"
+  },
+  {
+   "titulo": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+   "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+   "fuente": "CNBC",
+   "fecha": "Sat, 02 Jan 2027 16:47:40 GMT"
+  },
+  {
+   "titulo": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Sat, 02 Jan 2027 16:46:00 GMT"
+  },
+  {
+   "titulo": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals",
+   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Sat, 02 Jan 2027 16:38:00 GMT"
+  },
+  {
+   "titulo": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Sat, 02 Jan 2027 16:30:00 GMT"
+  },
+  {
+   "titulo": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+   "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+   "fuente": "CNBC",
+   "fecha": "Sat, 02 Jan 2027 16:18:39 GMT"
+  },
+  {
+   "titulo": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Sat, 02 Jan 2027 16:16:00 GMT"
+  },
+  {
    "titulo": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
    "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
    "fuente": "CNBC",
-   "fecha": "Sat, 02 Jan 2027 10:42:00 GMT"
+   "fecha": "Sat, 02 Jan 2027 15:22:08 GMT"
   },
   {
-   "titulo": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "fuente": "CNBC",
-   "fecha": "Sat, 02 Jan 2027 10:35:50 GMT"
+   "titulo": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+   "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Sat, 02 Jan 2027 15:15:00 GMT"
   },
   {
-   "titulo": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
-   "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+   "titulo": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+   "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+   "fuente": "MarketWatch",
+   "fecha": "Sat, 02 Jan 2027 15:15:00 GMT"
+  },
+  {
+   "titulo": "Highly successful people achieve more by ‘doing less,’ says Harvard-trained psychologist",
+   "url": "https://www.cnbc.com/make-it/2027/01/02/new-years-resolutions-how-to-stick-with-them.html",
    "fuente": "CNBC",
-   "fecha": "Sat, 02 Jan 2027 10:28:23 GMT"
+   "fecha": "Sat, 02 Jan 2027 15:00:01 GMT"
+  },
+  {
+   "titulo": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+   "url": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+   "fuente": "CNBC",
+   "fecha": "Sat, 02 Jan 2027 14:44:45 GMT"
   },
   {
    "titulo": "Domain experts: How industry experience can help you land your dream AI job",
@@ -258,34 +330,10 @@
    "fecha": "Sat, 02 Jan 2027 05:01:01 GMT"
   },
   {
-   "titulo": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Sat, 02 Jan 2027 02:26:00 GMT"
-  },
-  {
-   "titulo": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
-   "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Fri, 01 Jan 2027 20:30:00 GMT"
-  },
-  {
-   "titulo": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-   "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Fri, 01 Jan 2027 18:04:00 GMT"
-  },
-  {
-   "titulo": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Fri, 01 Jan 2027 18:00:00 GMT"
-  },
-  {
-   "titulo": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Fri, 01 Jan 2027 17:45:00 GMT"
+   "titulo": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+   "fuente": "CNBC",
+   "fecha": "Fri, 01 Jan 2027 21:01:48 GMT"
   },
   {
    "titulo": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
@@ -294,70 +342,22 @@
    "fecha": "Fri, 01 Jan 2027 17:22:10 GMT"
   },
   {
-   "titulo": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
-   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Fri, 01 Jan 2027 17:22:00 GMT"
-  },
-  {
-   "titulo": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-   "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Fri, 01 Jan 2027 17:15:00 GMT"
-  },
-  {
-   "titulo": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Fri, 01 Jan 2027 17:00:00 GMT"
-  },
-  {
-   "titulo": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
-   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Fri, 01 Jan 2027 16:01:00 GMT"
-  },
-  {
-   "titulo": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "fuente": "MarketWatch",
-   "fecha": "Fri, 01 Jan 2027 16:00:00 GMT"
-  },
-  {
-   "titulo": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "titulo": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+   "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
    "fuente": "CNBC",
-   "fecha": "Fri, 01 Jan 2027 05:01:01 GMT"
-  },
-  {
-   "titulo": "Trump hikes Canada auto tariffs to 35%",
-   "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-   "fuente": "CNBC",
-   "fecha": "Thu, 31 Dec 2026 23:22:08 GMT"
-  },
-  {
-   "titulo": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-   "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-   "fuente": "CNBC",
-   "fecha": "Thu, 31 Dec 2026 17:45:33 GMT"
-  },
-  {
-   "titulo": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "fuente": "CNBC",
-   "fecha": "Thu, 31 Dec 2026 17:03:21 GMT"
-  },
-  {
-   "titulo": "Energy investing outlook for 2027: Four themes to watch",
-   "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-   "fuente": "CNBC",
-   "fecha": "Thu, 31 Dec 2026 17:02:05 GMT"
+   "fecha": "Fri, 01 Jan 2027 08:05:30 GMT"
   },
   {
    "titulo": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
    "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
    "fuente": "CNBC",
    "fecha": "Thu, 31 Dec 2026 06:00:01 GMT"
+  },
+  {
+   "titulo": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+   "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+   "fuente": "CNBC",
+   "fecha": "Wed, 30 Dec 2026 18:14:38 GMT"
   }
  ],
  "videos": [
@@ -471,7 +471,7 @@
   }
  ],
  "directos": [],
- "ts": "2027-01-02T11:11:00Z",
+ "ts": "2027-01-02T17:27:36Z",
  "fallas": [
   "videos",
   "directos"
